@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cvl — クラウドボトムエンジニア</title>
+  <meta name="description" content="マルチクラウドと AI エージェントを、手を動かして確かめる。インフラ構築・API開発・IaC と、Claude Code の記事や個人開発ゲームの紹介。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="cvl — クラウドボトムエンジニア">
+  <meta property="og:description" content="マルチクラウドと AI エージェントを、手を動かして確かめる。">
+  <meta property="og:url" content="https://rniakkua35.github.io/rniakkua35/">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="cvl トップへ">
+        <img src="assets/logo.svg" alt="" width="32" height="32">
+        <span>cvl</span>
+      </a>
+      <nav class="nav" aria-label="ページ内">
+        <a href="#about">About</a>
+        <a href="#now">Now</a>
+        <a href="#skills">Skills</a>
+        <a href="#writing">Writing</a>
+        <a href="#works">Works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="kicker">~/whoami</p>
+          <h1>cvl</h1>
+          <p class="role">クラウドボトムエンジニア <span class="role-en">Cloud × AI Agent</span></p>
+          <p class="lead">マルチクラウドと AI エージェントを、<br class="br-sp">手を動かして確かめる。</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="https://zenn.dev/cvl">Zenn で記事を読む</a>
+            <a class="btn btn-ghost" href="https://github.com/rniakkua35">GitHub</a>
+          </div>
+        </div>
+
+        <figure class="terminal" aria-label="プロフィール">
+          <div class="terminal-bar" aria-hidden="true"><i></i><i></i><i></i><span>whoami.yaml</span></div>
+<pre><code><span class="t-prompt">$</span> cat whoami.yaml
+<span class="t-key">handle:</span>  cvl
+<span class="t-key">role:</span>    クラウドボトムエンジニア
+<span class="t-key">base:</span>    Tokyo
+<span class="t-key">focus:</span>   AWS · Google Cloud · Azure
+         Claude Code · MCP
+<span class="t-key">policy:</span>  まず動かす。
+         詰まったところを記事にする<span class="t-cursor" aria-hidden="true"></span></code></pre>
+        </figure>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">01 / about</p>
+          <h2 id="about-title">About</h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>AWS・Google Cloud・Azure を横断して、<strong>インフラ構築から API 開発、IaC まで</strong>手を動かしているエンジニアです。静的ホスティング、コンテナデプロイ、IAM 認証あたりが主戦場です。</p>
+            <p>最近は <strong>Claude Code / Claude API</strong> を使った AI エージェントを、実務のワークフローに組み込むことに関心があります。hooks や skills、MCP の自作まで。</p>
+            <p>詰まった話・解決した話は <a href="https://zenn.dev/cvl">Zenn</a> に書いています（記事 <!-- ZENN-COUNT:START -->33<!-- ZENN-COUNT:END --> 本）。個人開発では、Cloudflare Workers で動く小さなブラウザゲームを作っています。</p>
+          </div>
+          <aside class="card offcloud" aria-labelledby="offcloud-title">
+            <h3 id="offcloud-title">Off the cloud</h3>
+            <ul>
+              <li><span class="dot" aria-hidden="true"></span>応用言語学が専攻。TOEIC 930。統語論の視点で、英文を「形」から解く話も書いています</li>
+              <li><span class="dot" aria-hidden="true"></span>サッカーとランニングをずっと続けていて、チーム運営もしています</li>
+              <li><span class="dot" aria-hidden="true"></span>走行ログを MCP 経由で分析するのが最近の遊び場です</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Now / Next -->
+    <section class="section section-alt" id="now" aria-labelledby="now-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">02 / now</p>
+          <h2 id="now-title">Now</h2>
+        </header>
+        <div class="now-grid">
+          <article class="card now-card">
+            <div class="now-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="8" cy="7" r="1.4" fill="currentColor"/><circle cx="8" cy="12" r="1.4" fill="currentColor"/><circle cx="8" cy="17" r="1.4" fill="currentColor"/></svg>
+            </div>
+            <h3>インフラ構築</h3>
+            <p>クラウドを横断して、ホスティング・コンテナ・認証まわりを組む。</p>
+            <ul class="tags"><li>AWS</li><li>Google Cloud</li><li>Azure</li><li>Linux</li></ul>
+          </article>
+          <article class="card now-card">
+            <div class="now-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>API 開発</h3>
+            <p>Python / FastAPI で API を作り、コンテナにしてデプロイする。</p>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>Docker</li><li>Cloud Run</li></ul>
+          </article>
+          <article class="card now-card">
+            <div class="now-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M6 3h9l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h7M9 16h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>IaC</h3>
+            <p>構成をコードにして、デプロイまでパイプラインで回す。</p>
+            <ul class="tags"><li>Terraform</li><li>GitHub Actions</li><li>CI/CD</li></ul>
+          </article>
+        </div>
+        <p class="next"><span class="next-label">Next</span>特に決めていません。気になったものから、まず動かして確かめます。</p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">03 / skills</p>
+          <h2 id="skills-title">Skills</h2>
+        </header>
+        <dl class="skills">
+          <div class="skill-row"><dt>AWS</dt><dd><ul class="tags"><li>S3</li><li>Lambda</li><li>API Gateway</li><li>EC2</li></ul></dd></div>
+          <div class="skill-row"><dt>Google Cloud</dt><dd><ul class="tags"><li>Cloud Run</li><li>Cloud Storage</li><li>Artifact Registry</li><li>Secret Manager</li><li>IAM / OIDC</li></ul></dd></div>
+          <div class="skill-row"><dt>Azure</dt><dd><ul class="tags"><li>Azure OpenAI Service</li><li>Azure CLI</li></ul></dd></div>
+          <div class="skill-row"><dt>Edge / Hosting</dt><dd><ul class="tags"><li>Cloudflare Workers</li><li>Firebase Hosting</li><li>Firebase Auth</li><li>GitHub Pages</li></ul></dd></div>
+          <div class="skill-row"><dt>Language</dt><dd><ul class="tags"><li>Python (FastAPI)</li><li>TypeScript</li><li>JavaScript</li><li>React + Vite</li><li>HTML / CSS</li></ul></dd></div>
+          <div class="skill-row"><dt>AI / Agent</dt><dd><ul class="tags tags-accent"><li>Claude Code</li><li>Claude API</li><li>MCP</li><li>Claude Design</li><li>Claude Cowork</li><li>OpenAI API</li><li>Gemini</li></ul></dd></div>
+          <div class="skill-row"><dt>IaC / Ops</dt><dd><ul class="tags"><li>Terraform</li><li>GitHub Actions</li><li>Docker</li><li>GA4</li><li>draw.io</li></ul></dd></div>
+          <div class="skill-row"><dt>Server</dt><dd><ul class="tags"><li>Rocky Linux / RHEL</li><li>OpenSSH</li><li>Postfix</li></ul></dd></div>
+        </dl>
+        <div class="card stats" aria-label="統計">
+          <p class="kicker">~/stats</p>
+<!-- STATS:START -->
+          <div class="stat-tiles">
+            <div class="stat"><span class="stat-value">33</span><span class="stat-label">Zenn の記事</span></div>
+            <div class="stat"><span class="stat-value">8</span><span class="stat-label">直近30日の記事</span></div>
+            <div class="stat"><span class="stat-value">12/04</span><span class="stat-label">最終投稿</span></div>
+            <div class="stat"><span class="stat-value">4</span><span class="stat-label">公開リポジトリ</span></div>
+          </div>
+          <p class="langs-title">公開リポジトリの言語</p>
+          <div class="lang-bar" role="img" aria-label="Python 50%、HTML 29%、JavaScript 18%、CSS 4%">
+            <span style="flex-grow:500;background:#0ea5e9" title="Python 50%"></span>
+            <span style="flex-grow:285;background:#8b5cf6" title="HTML 29%"></span>
+            <span style="flex-grow:179;background:#d97706" title="JavaScript 18%"></span>
+            <span style="flex-grow:36;background:#db2777" title="CSS 4%"></span>
+          </div>
+          <ul class="lang-legend">
+            <li><i style="background:#0ea5e9" aria-hidden="true"></i>Python <b>50%</b></li>
+            <li><i style="background:#8b5cf6" aria-hidden="true"></i>HTML <b>29%</b></li>
+            <li><i style="background:#d97706" aria-hidden="true"></i>JavaScript <b>18%</b></li>
+            <li><i style="background:#db2777" aria-hidden="true"></i>CSS <b>4%</b></li>
+          </ul>
+<!-- STATS:END -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Writing -->
+    <section class="section section-alt" id="writing" aria-labelledby="writing-title">
+      <div class="wrap">
+        <header class="section-head section-head-row">
+          <div>
+            <p class="kicker">04 / writing</p>
+            <h2 id="writing-title">Writing</h2>
+          </div>
+          <a class="more" href="https://zenn.dev/cvl">Zenn ですべての記事を見る（<!-- ZENN-COUNT:START -->33<!-- ZENN-COUNT:END --> 本）→</a>
+        </header>
+        <div class="posts">
+<!-- ZENN:START -->
+          <a class="post" href="https://zenn.dev/cvl/articles/claude-code-handy-tips">
+            <span class="post-emoji" aria-hidden="true">🧰</span>
+            <span class="post-body">
+              <span class="post-title">Claude Code の便利機能・小技集 ― /color・/fork から「!」「@」、モードの使い分けまで</span>
+              <span class="post-meta"><time datetime="2026-12-04">2026.12.04</time></span>
+            </span>
+          </a>
+          <a class="post" href="https://zenn.dev/cvl/articles/claude-code-instruction-placement">
+            <span class="post-emoji" aria-hidden="true">🗂️</span>
+            <span class="post-body">
+              <span class="post-title">Claude Code の指示はどこに書くか — 「いつ読み込まれるか」で選ぶ設定と、反復・レビューの進め方</span>
+              <span class="post-meta"><time datetime="2026-12-03">2026.12.03</time></span>
+            </span>
+          </a>
+          <a class="post" href="https://zenn.dev/cvl/articles/7894157645a2c7">
+            <span class="post-emoji" aria-hidden="true">🔁</span>
+            <span class="post-body">
+              <span class="post-title">Claude API で最小のエージェントを作る ― agentic loop を手で書いて動かす</span>
+              <span class="post-meta"><time datetime="2026-11-29">2026.11.29</time></span>
+            </span>
+          </a>
+          <a class="post" href="https://zenn.dev/cvl/articles/3eee9a1c9ce532">
+            <span class="post-emoji" aria-hidden="true">🪝</span>
+            <span class="post-body">
+              <span class="post-title">Claude Code hooks 入門 ― 観察用 hook で stdin の JSON を覗いてから書く</span>
+              <span class="post-meta"><time datetime="2026-11-27">2026.11.27</time></span>
+            </span>
+          </a>
+          <a class="post" href="https://zenn.dev/cvl/articles/6f7c71c7ebebd7">
+            <span class="post-emoji" aria-hidden="true">🔎</span>
+            <span class="post-body">
+              <span class="post-title">Claude Code の組み込みツールと検索の考え方：Read / Edit / Grep / Glob とエンベディング</span>
+              <span class="post-meta"><time datetime="2026-11-26">2026.11.26</time></span>
+            </span>
+          </a>
+          <a class="post" href="https://zenn.dev/cvl/articles/6284c34774b51c">
+            <span class="post-emoji" aria-hidden="true">⏱️</span>
+            <span class="post-body">
+              <span class="post-title">Claude Code で「必ず」を実現する ― permissions・hooks・plan mode の選び方</span>
+              <span class="post-meta"><time datetime="2026-11-25">2026.11.25</time></span>
+            </span>
+          </a>
+<!-- ZENN:END -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <section class="section" id="works" aria-labelledby="works-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">05 / works</p>
+          <h2 id="works-title">Works</h2>
+        </header>
+
+        <h3 class="group-title">Games <span>Cloudflare Workers で動くブラウザゲーム</span></h3>
+        <div class="works">
+          <article class="card work">
+            <div class="work-icon" aria-hidden="true">🐈</div>
+            <h4>ねこにわ</h4>
+            <p>3匹の猫を庭でおせわする、スマホ向けの育成ゲーム。時間は現実の時刻で進みます。</p>
+            <ul class="tags"><li>JavaScript</li><li>Cloudflare Workers</li></ul>
+            <div class="work-links"><a class="btn btn-small btn-primary" href="https://neko-ikusei.cvl-lab.workers.dev">遊ぶ</a></div>
+          </article>
+          <article class="card work">
+            <div class="work-icon" aria-hidden="true">⚽</div>
+            <h4>SHINNN育成計画</h4>
+            <p>FC木内の SHINNN を、2年間（48ターン）の練習で全国制覇のエースに育てる育成シミュレーション。</p>
+            <ul class="tags"><li>JavaScript</li><li>Cloudflare Workers</li></ul>
+            <div class="work-links"><a class="btn btn-small btn-primary" href="https://shinnn-ikusei.cvl-lab.workers.dev">遊ぶ</a></div>
+          </article>
+          <article class="card work">
+            <div class="work-icon" aria-hidden="true">🦊</div>
+            <h4>生態系シミュレーション</h4>
+            <p>草・ウサギ・キツネが暮らす草原。3つのつまみを調整して、ウサギとキツネをできるだけ長く共存させます。</p>
+            <ul class="tags"><li>JavaScript</li><li>Cloudflare Workers</li></ul>
+            <div class="work-links">
+              <a class="btn btn-small btn-primary" href="https://ecosystem-sim.cvl-lab.workers.dev">遊ぶ</a>
+              <a class="btn btn-small btn-ghost" href="https://github.com/rniakkua35/ecosystem-sim">GitHub</a>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="group-title">APIs &amp; Demos <span>生成AI の API とデザインシステム</span></h3>
+        <div class="works">
+          <article class="card work">
+            <div class="work-icon" aria-hidden="true">✨</div>
+            <h4>text-generate-gemini</h4>
+            <p>Google Gemini を使ったテキスト生成 API。FastAPI で実装しています。</p>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>Docker</li></ul>
+            <div class="work-links"><a class="btn btn-small btn-ghost" href="https://github.com/rniakkua35/text-generate-gemini">GitHub</a></div>
+          </article>
+          <article class="card work">
+            <div class="work-icon" aria-hidden="true">☁️</div>
+            <h4>api-azureopenai-textgenerate</h4>
+            <p>Azure OpenAI を FastAPI でラップして、Cloud Run にデプロイするテキスト生成 API。</p>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>Cloud Run</li></ul>
+            <div class="work-links"><a class="btn btn-small btn-ghost" href="https://github.com/rniakkua35/api-azureopenai-textgenerate">GitHub</a></div>
+          </article>
+          <article class="card work">
+            <div class="work-icon" aria-hidden="true">🎨</div>
+            <h4>designsystem-demo</h4>
+            <p>Claude Design で作ったデザインシステムのデモ。架空の事務所のプレゼン資料ガイドラインです。</p>
+            <ul class="tags"><li>HTML</li><li>Claude Design</li></ul>
+            <div class="work-links">
+              <a class="btn btn-small btn-primary" href="https://rniakkua35.github.io/designsystem-demo/">見る</a>
+              <a class="btn btn-small btn-ghost" href="https://github.com/rniakkua35/designsystem-demo">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="" width="28" height="28">
+        <span>cvl</span>
+      </div>
+      <p class="footer-note">記事一覧と統計は GitHub Actions で毎日更新しています。最終更新 <!-- UPDATED:START -->2026-12-04<!-- UPDATED:END --></p>
+      <nav class="footer-links" aria-label="外部リンク">
+        <a href="https://zenn.dev/cvl">Zenn</a>
+        <a href="https://github.com/rniakkua35">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
