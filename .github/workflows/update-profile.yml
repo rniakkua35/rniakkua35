@@ -1,0 +1,38 @@
+# Zenn の最新記事と統計を、README とサイト（docs/）に毎日書き込む。
+# 中身が変わったときだけコミットする。Actions タブの「Run workflow」で手動実行もできる。
+name: Update profile
+
+on:
+  schedule:
+    - cron: "0 21 * * *" # 毎日 06:00 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Zenn と GitHub から取得して書き込む
+        run: python3 scripts/update_profile.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 変更があればコミット
+        run: |
+          if git diff --quiet; then
+            echo "変更なし"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md docs/
+          git commit -m "chore: Zenn の記事と統計を自動更新"
+          git push

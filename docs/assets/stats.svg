@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 248" width="800" height="248" role="img" aria-labelledby="stats-title stats-desc">
+  <title id="stats-title">cvl の統計</title>
+  <desc id="stats-desc">Zenn の記事 33、直近30日の記事 8、最終投稿 12/04、公開リポジトリ 4。公開リポジトリの言語: Python 50%、HTML 29%、JavaScript 18%、CSS 4%</desc>
+  <rect x="0.5" y="0.5" width="799" height="247" rx="16" fill="#0b1220" stroke="#1e2a44"/>
+  <text x="32" y="40" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="1" fill="#22d3ee">~/stats</text>
+  <text x="768" y="40" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#64748b">updated 2026-12-04</text>
+  <rect x="32" y="64" width="172" height="88" rx="12" fill="#111c33" stroke="#1e2a44"/>
+  <text x="52" y="110" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e2e8f0">33</text>
+  <text x="52" y="136" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94a3b8">Zenn の記事</text>
+  <rect x="220" y="64" width="172" height="88" rx="12" fill="#111c33" stroke="#1e2a44"/>
+  <text x="240" y="110" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e2e8f0">8</text>
+  <text x="240" y="136" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94a3b8">直近30日の記事</text>
+  <rect x="408" y="64" width="172" height="88" rx="12" fill="#111c33" stroke="#1e2a44"/>
+  <text x="428" y="110" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e2e8f0">12/04</text>
+  <text x="428" y="136" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94a3b8">最終投稿</text>
+  <rect x="596" y="64" width="172" height="88" rx="12" fill="#111c33" stroke="#1e2a44"/>
+  <text x="616" y="110" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e2e8f0">4</text>
+  <text x="616" y="136" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94a3b8">公開リポジトリ</text>
+  <text x="32" y="178" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94a3b8">公開リポジトリの言語</text>
+  <clipPath id="bar"><rect x="32" y="190" width="736" height="8" rx="4.0"/></clipPath>
+  <g clip-path="url(#bar)">
+    <rect x="32.0" y="190" width="365.0" height="8" fill="#0ea5e9"><title>Python 50%</title></rect>
+    <rect x="399.0" y="190" width="208.1" height="8" fill="#8b5cf6"><title>HTML 29%</title></rect>
+    <rect x="609.1" y="190" width="131.0" height="8" fill="#d97706"><title>JavaScript 18%</title></rect>
+    <rect x="742.1" y="190" width="25.9" height="8" fill="#db2777"><title>CSS 4%</title></rect>
+  </g>
+  <circle cx="37" cy="220" r="5" fill="#0ea5e9"/>
+  <text x="48" y="225" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#cbd5e1">Python 50%</text>
+  <circle cx="155" cy="220" r="5" fill="#8b5cf6"/>
+  <text x="166" y="225" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#cbd5e1">HTML 29%</text>
+  <circle cx="257" cy="220" r="5" fill="#d97706"/>
+  <text x="268" y="225" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#cbd5e1">JavaScript 18%</text>
+  <circle cx="406" cy="220" r="5" fill="#db2777"/>
+  <text x="417" y="225" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#cbd5e1">CSS 4%</text>
+</svg>
