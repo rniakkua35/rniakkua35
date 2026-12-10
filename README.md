@@ -23,7 +23,7 @@
 
 - **AWS・Google Cloud・Azure** を横断して、インフラ構築から API 開発、IaC まで。静的ホスティング、コンテナデプロイ、IAM 認証あたりが主戦場
 - **Claude Code / Claude API** を使った AI エージェントを、実務のワークフローに組み込むことに関心があります。hooks や skills、MCP の自作まで
-- 詰まった話・解決した話は **[Zenn](https://zenn.dev/cvl)** に書いています（記事 <!-- ZENN-COUNT:START -->33<!-- ZENN-COUNT:END --> 本）
+- 詰まった話・解決した話は **[Zenn](https://zenn.dev/cvl)** に書いています（記事 <!-- ZENN-COUNT:START -->34<!-- ZENN-COUNT:END --> 本）
 - 個人開発では、Cloudflare Workers で動く小さなブラウザゲームを作っています
 
 ## Now
@@ -72,11 +72,11 @@
 Zenn の最新記事（毎日自動で更新）
 
 <!-- ZENN:START -->
+- 📘 [静的サイトにカスタムドメインを設定する【Firebase Hosting + Google Cloud】](https://zenn.dev/cvl/articles/29b50fe602bc01) <sub>2026-12-10</sub>
 - 🧰 [Claude Code の便利機能・小技集 ― /color・/fork から「!」「@」、モードの使い分けまで](https://zenn.dev/cvl/articles/claude-code-handy-tips) <sub>2026-12-04</sub>
 - 🗂️ [Claude Code の指示はどこに書くか — 「いつ読み込まれるか」で選ぶ設定と、反復・レビューの進め方](https://zenn.dev/cvl/articles/claude-code-instruction-placement) <sub>2026-12-03</sub>
 - 🔁 [Claude API で最小のエージェントを作る ― agentic loop を手で書いて動かす](https://zenn.dev/cvl/articles/7894157645a2c7) <sub>2026-11-29</sub>
 - 🪝 [Claude Code hooks 入門 ― 観察用 hook で stdin の JSON を覗いてから書く](https://zenn.dev/cvl/articles/3eee9a1c9ce532) <sub>2026-11-27</sub>
-- 🔎 [Claude Code の組み込みツールと検索の考え方：Read / Edit / Grep / Glob とエンベディング](https://zenn.dev/cvl/articles/6f7c71c7ebebd7) <sub>2026-11-26</sub>
 <!-- ZENN:END -->
 
 → **[すべての記事を見る（zenn.dev/cvl）](https://zenn.dev/cvl)**

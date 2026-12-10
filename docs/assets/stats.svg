@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 248" width="800" height="248" role="img" aria-labelledby="stats-title stats-desc">
   <title id="stats-title">cvl の統計</title>
-  <desc id="stats-desc">Zenn の記事 33、直近30日の記事 8、最終投稿 12/04、公開リポジトリ 4。公開リポジトリの言語: Python 50%、HTML 28%、JavaScript 16%、CSS 6%</desc>
+  <desc id="stats-desc">Zenn の記事 34、直近30日の記事 9、最終投稿 12/10、公開リポジトリ 4。公開リポジトリの言語: Python 50%、HTML 28%、JavaScript 16%、CSS 6%</desc>
   <rect x="0.5" y="0.5" width="799" height="247" rx="16" fill="#0b1220" stroke="#1e2a44"/>
   <text x="32" y="40" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="1" fill="#22d3ee">~/stats</text>
-  <text x="768" y="40" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#64748b">updated 2026-12-05</text>
+  <text x="768" y="40" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#64748b">updated 2026-12-10</text>
   <rect x="32" y="64" width="172" height="88" rx="12" fill="#111c33" stroke="#1e2a44"/>
-  <text x="52" y="110" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e2e8f0">33</text>
+  <text x="52" y="110" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e2e8f0">34</text>
   <text x="52" y="136" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94a3b8">Zenn の記事</text>
   <rect x="220" y="64" width="172" height="88" rx="12" fill="#111c33" stroke="#1e2a44"/>
-  <text x="240" y="110" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e2e8f0">8</text>
+  <text x="240" y="110" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e2e8f0">9</text>
   <text x="240" y="136" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94a3b8">直近30日の記事</text>
   <rect x="408" y="64" width="172" height="88" rx="12" fill="#111c33" stroke="#1e2a44"/>
-  <text x="428" y="110" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e2e8f0">12/04</text>
+  <text x="428" y="110" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e2e8f0">12/10</text>
   <text x="428" y="136" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94a3b8">最終投稿</text>
   <rect x="596" y="64" width="172" height="88" rx="12" fill="#111c33" stroke="#1e2a44"/>
   <text x="616" y="110" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e2e8f0">4</text>
