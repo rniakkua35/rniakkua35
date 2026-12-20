@@ -75,7 +75,7 @@
           <div class="about-text">
             <p>AWS・Google Cloud・Azure を横断して、<strong>インフラ構築から API 開発、IaC まで</strong>手を動かしているエンジニアです。静的ホスティング、コンテナデプロイ、IAM 認証あたりが主戦場です。</p>
             <p>最近は <strong>Claude Code / Claude API</strong> を使った AI エージェントを、実務のワークフローに組み込むことに関心があります。hooks や skills、MCP の自作まで。</p>
-            <p>詰まった話・解決した話は <a href="https://zenn.dev/cvl">Zenn</a> に書いています（記事 <!-- ZENN-COUNT:START -->38<!-- ZENN-COUNT:END --> 本）。個人開発では、Cloudflare Workers で動く小さなブラウザゲームを作っています。</p>
+            <p>詰まった話・解決した話は <a href="https://zenn.dev/cvl">Zenn</a> に書いています（記事 <!-- ZENN-COUNT:START -->39<!-- ZENN-COUNT:END --> 本）。個人開発では、Cloudflare Workers で動く小さなブラウザゲームを作っています。</p>
           </div>
           <aside class="card offcloud" aria-labelledby="offcloud-title">
             <h3 id="offcloud-title">Off the cloud</h3>
@@ -147,10 +147,10 @@
           <p class="kicker">~/stats</p>
 <!-- STATS:START -->
           <div class="stat-tiles">
-            <div class="stat"><span class="stat-value">38</span><span class="stat-label">Zenn の記事</span></div>
-            <div class="stat"><span class="stat-value">13</span><span class="stat-label">直近30日の記事</span></div>
-            <div class="stat"><span class="stat-value">12/19</span><span class="stat-label">最終投稿</span></div>
-            <div class="stat"><span class="stat-value">6</span><span class="stat-label">公開リポジトリ</span></div>
+            <div class="stat"><span class="stat-value">39</span><span class="stat-label">Zenn の記事</span></div>
+            <div class="stat"><span class="stat-value">14</span><span class="stat-label">直近30日の記事</span></div>
+            <div class="stat"><span class="stat-value">12/20</span><span class="stat-label">最終投稿</span></div>
+            <div class="stat"><span class="stat-value">7</span><span class="stat-label">公開リポジトリ</span></div>
           </div>
           <p class="langs-title">公開リポジトリの言語</p>
           <div class="lang-bar" role="img" aria-label="Python 50%、HTML 19%、JavaScript 11%、HCL 10%、Other 11%">
@@ -180,10 +180,17 @@
             <p class="kicker">04 / writing</p>
             <h2 id="writing-title">Writing</h2>
           </div>
-          <a class="more" href="https://zenn.dev/cvl">Zenn ですべての記事を見る（<!-- ZENN-COUNT:START -->38<!-- ZENN-COUNT:END --> 本）→</a>
+          <a class="more" href="https://zenn.dev/cvl">Zenn ですべての記事を見る（<!-- ZENN-COUNT:START -->39<!-- ZENN-COUNT:END --> 本）→</a>
         </header>
         <div class="posts">
 <!-- ZENN:START -->
+          <a class="post" href="https://zenn.dev/cvl/articles/claude-api-vs-bedrock-runtime-mantle">
+            <span class="post-emoji" aria-hidden="true">🧭</span>
+            <span class="post-body">
+              <span class="post-title">Claude API と Bedrock（runtime / mantle）の違い</span>
+              <span class="post-meta"><time datetime="2026-12-20">2026.12.20</time></span>
+            </span>
+          </a>
           <a class="post" href="https://zenn.dev/cvl/articles/claude-code-buddy">
             <span class="post-emoji" aria-hidden="true">🥚</span>
             <span class="post-body">
@@ -219,13 +226,6 @@
               <span class="post-meta"><time datetime="2026-12-10">2026.12.10</time></span>
             </span>
           </a>
-          <a class="post" href="https://zenn.dev/cvl/articles/claude-code-handy-tips">
-            <span class="post-emoji" aria-hidden="true">🧰</span>
-            <span class="post-body">
-              <span class="post-title">Claude Code の便利機能・小技集 ― /color・/fork から「!」「@」、モードの使い分けまで</span>
-              <span class="post-meta"><time datetime="2026-12-04">2026.12.04</time></span>
-            </span>
-          </a>
 <!-- ZENN:END -->
         </div>
       </div>
@@ -238,6 +238,17 @@
           <p class="kicker">05 / works</p>
           <h2 id="works-title">Works</h2>
         </header>
+
+        <h3 class="group-title">AI Agent <span>Claude から使う MCP サーバー</span></h3>
+        <div class="works">
+          <article class="card work work-wide">
+            <div class="work-icon" aria-hidden="true">⌚</div>
+            <h4>garmin-personal-mcp</h4>
+            <p>Garmin Connect の公式 Personal API（読み取り専用）で、HRV・睡眠・Body Battery・VO2max などを Claude から読めるようにするローカル MCP サーバー。通信はこの PC と Garmin の間だけです。</p>
+            <ul class="tags"><li>Python</li><li>MCP</li><li>Claude Code</li></ul>
+            <div class="work-links"><a class="btn btn-small btn-ghost" href="https://github.com/rniakkua35/garmin-personal-mcp">GitHub</a></div>
+          </article>
+        </div>
 
         <h3 class="group-title">Games <span>Cloudflare Workers で動くブラウザゲーム</span></h3>
         <div class="works">

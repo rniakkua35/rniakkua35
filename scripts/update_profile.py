@@ -7,10 +7,12 @@ GitHub Actions が毎日実行する（.github/workflows/update-profile.yml）�
 
 書き換えるのは、次の目印で挟まれた部分だけ:
     <!-- ZENN:START --> ... <!-- ZENN:END -->              最新記事
+    <!-- WORKS:START --> ... <!-- WORKS:END -->            作品カードの並び（README のみ）
     <!-- ZENN-COUNT:START -->33<!-- ZENN-COUNT:END -->    記事数
     <!-- STATS:START --> ... <!-- STATS:END -->            統計（サイトのみ）
     <!-- UPDATED:START -->...<!-- UPDATED:END -->         更新日
-統計カード docs/assets/stats.svg は毎回まるごと作り直す。
+README の画像 docs/assets/readme/*.svg（ターミナル風のプロフィール・スタック・作品カード）は
+毎回まるごと作り直す。文言は scripts/profile_content.py、描き方は scripts/svg_cards.py にある。
 標準ライブラリだけで動く。
 """
 
@@ -25,6 +27,9 @@ import sys
 import urllib.request
 from pathlib import Path
 
+import svg_cards
+from profile_content import ASCII_LOGO, PROFILE, STACK, WORKS
+
 ZENN_USER = "cvl"
 GITHUB_USER = "rniakkua35"
 EXCLUDE_REPOS = {GITHUB_USER}  # このリポジトリ自体は言語の集計に入れない
@@ -36,7 +41,7 @@ SITE_LATEST = 6
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 SITE = ROOT / "docs" / "index.html"
-STATS_SVG = ROOT / "docs" / "assets" / "stats.svg"
+ASSETS = ROOT / "docs" / "assets" / "readme"
 
 JST = dt.timezone(dt.timedelta(hours=9))
 
@@ -46,6 +51,7 @@ SLOT_COLORS = ["#0ea5e9", "#8b5cf6", "#d97706", "#db2777"]
 PREFERRED = {"Python": 0, "HTML": 1, "JavaScript": 2, "CSS": 3}
 OTHER_COLOR = "#64748b"
 MAX_LANGS = 4  # 5つ目以降は「Other」にまとめる
+SHORT_LANG = {"JavaScript": "JS", "TypeScript": "TS"}  # ターミナル画像で横幅を詰めるための略称
 
 
 # ---------------------------------------------------------------- fetch
@@ -71,8 +77,8 @@ def fetch_zenn_articles() -> list[dict]:
     return articles
 
 
-def fetch_github(token: str | None) -> tuple[int, dict[str, float]]:
-    """公開リポジトリの数と、言語ごとの重み（リポジトリ1つ＝1として、その中の割合で配分）を返す。
+def fetch_github(token: str | None) -> tuple[int, dict[str, float], dt.date]:
+    """公開リポジトリの数、言語ごとの重み（リポジトリ1つ＝1として、その中の割合で配分）、アカウントの作成日を返す。
 
     バイト数をそのまま足すと、巨大な HTML を含むリポジトリ1つで割合が埋まってしまうため、
     リポジトリごとに割合へ直してから足している。
@@ -89,7 +95,8 @@ def fetch_github(token: str | None) -> tuple[int, dict[str, float]]:
             continue
         for name, size in langs.items():
             weights[name] = weights.get(name, 0.0) + size / total
-    return len(repos), weights
+    user = get_json(f"https://api.github.com/users/{GITHUB_USER}", token)
+    return len(repos), weights, jst_date(user["created_at"].replace("Z", "+00:00"))
 
 
 # ---------------------------------------------------------------- render
@@ -106,8 +113,28 @@ def render_readme_list(articles: list[dict]) -> str:
     lines = []
     for a in articles[:README_LATEST]:
         title = a["title"].replace("[", "\\[").replace("]", "\\]")
-        lines.append(f"- {a['emoji']} [{title}]({article_url(a)}) <sub>{jst_date(a['published_at']):%Y-%m-%d}</sub>")
+        lines.append(f"- <samp>{jst_date(a['published_at']):%Y-%m-%d}</samp>&nbsp; {a['emoji']} [{title}]({article_url(a)})")
     return "\n".join(lines)
+
+
+def picture(name: str, alt: str, width: str, href: str | None = None) -> str:
+    """ダーク・ライトを GitHub の表示モードで切り替える画像。"""
+    base = "docs/assets/readme"
+    pic = (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{base}/{name}-dark.svg">'
+           f'<source media="(prefers-color-scheme: light)" srcset="{base}/{name}-light.svg">'
+           f'<img src="{base}/{name}-dark.svg" width="{width}" alt="{html.escape(alt)}"></picture>')
+    return f'<a href="{html.escape(href)}">{pic}</a>' if href else pic
+
+
+def render_readme_works() -> str:
+    """横長のカード（featured）を先に1枚ずつ、残りは2列に並べる。"""
+    featured = [w for w in WORKS if w.get("featured")]
+    others = [w for w in WORKS if not w.get("featured")]
+    alt = lambda w: f'{w["name"]}（{w["kind"]}）: {w["desc"]}'
+    blocks = [picture(f'work-{w["slug"]}', alt(w), "100%", w["url"]) for w in featured]
+    if others:
+        blocks.append("\n".join(picture(f'work-{w["slug"]}', alt(w), "49%", w["url"]) for w in others))
+    return "\n\n".join(blocks)
 
 
 def render_site_cards(articles: list[dict]) -> str:
@@ -181,56 +208,40 @@ def render_stats_html(tiles: list[tuple[str, str]], segs: list[tuple[str, float,
     return "\n".join(out)
 
 
-def render_stats_svg(tiles: list[tuple[str, str]], segs: list[tuple[str, float, str]], today: dt.date) -> str:
-    W, H, PAD = 800, 248, 32
-    tile_w, tile_gap, tile_y, tile_h = 172, 16, 64, 88
-    sans = "'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif"
-    mono = "'JetBrains Mono', 'SFMono-Regular', Consolas, monospace"
+def uptime(since: dt.date, today: dt.date) -> str:
+    months = (today.year - since.year) * 12 + today.month - since.month - (today.day < since.day)
+    years, months = divmod(max(months, 0), 12)
+    unit = lambda n, w: f"{n} {w}" + ("s" if n != 1 else "")
+    return ", ".join(p for p in (unit(years, "year") if years else "", unit(months, "month")) if p)
 
-    out = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
-        f'aria-labelledby="stats-title stats-desc">',
-        '  <title id="stats-title">cvl の統計</title>',
+
+def short_title(title: str) -> str:
+    """「本題 ― 副題」の形なら本題だけにする。"""
+    return re.split(r"\s[―—]\s", title)[0].strip()
+
+
+def render_readme_svgs(articles: list[dict], repo_count: int, segs: list[tuple[str, float, str]],
+                       since: dt.date, today: dt.date) -> dict[Path, str]:
+    recent = sum(1 for a in articles if (today - jst_date(a["published_at"])).days < 30)
+    rows = [(k, uptime(since, today) if v is None else v) for k, v in PROFILE]
+    stats = [
+        ("Zenn", f"{len(articles)} articles · {recent} in 30 days"),
+        ("Repos", f"{repo_count} public"),
     ]
-    desc = "、".join(f"{label} {value}" for value, label in tiles)
-    desc += "。公開リポジトリの言語: " + langs_summary(segs)
-    out.append(f'  <desc id="stats-desc">{html.escape(desc)}</desc>')
-    out.append(f'  <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="16" fill="#0b1220" stroke="#1e2a44"/>')
-    out.append(f'  <text x="{PAD}" y="40" font-family="{mono}" font-size="13" letter-spacing="1" fill="#22d3ee">~/stats</text>')
-    out.append(f'  <text x="{W - PAD}" y="40" text-anchor="end" font-family="{mono}" font-size="12" fill="#64748b">'
-               f'updated {today:%Y-%m-%d}</text>')
+    latest = None
+    if articles:
+        a = articles[0]
+        latest = (f"{jst_date(a['published_at']):%m/%d}", short_title(a["title"]))
+    langs = [(SHORT_LANG.get(n, n), p, c) for n, p, c in segs]
 
-    for i, (value, label) in enumerate(tiles):
-        x = PAD + i * (tile_w + tile_gap)
-        out.append(f'  <rect x="{x}" y="{tile_y}" width="{tile_w}" height="{tile_h}" rx="12" fill="#111c33" stroke="#1e2a44"/>')
-        out.append(f'  <text x="{x + 20}" y="{tile_y + 46}" font-family="{sans}" font-size="32" font-weight="600" '
-                   f'fill="#e2e8f0">{html.escape(value)}</text>')
-        out.append(f'  <text x="{x + 20}" y="{tile_y + 72}" font-family="{sans}" font-size="13" fill="#94a3b8">'
-                   f'{html.escape(label)}</text>')
-
-    # 言語の割合：細い分割バー（8px・両端丸め・区切りは背景色の2pxすき間）＋凡例に名前と割合
-    bar_x, bar_y, bar_w, bar_h, gap = PAD, 190, W - PAD * 2, 8, 2
-    out.append(f'  <text x="{PAD}" y="{bar_y - 12}" font-family="{sans}" font-size="13" fill="#94a3b8">公開リポジトリの言語</text>')
-    out.append(f'  <clipPath id="bar"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="{bar_h / 2}"/></clipPath>')
-    out.append('  <g clip-path="url(#bar)">')
-    usable = bar_w - gap * (len(segs) - 1)
-    cx = bar_x
-    for name, share, color in segs:
-        w = usable * share
-        out.append(f'    <rect x="{cx:.1f}" y="{bar_y}" width="{w:.1f}" height="{bar_h}" fill="{color}">'
-                   f'<title>{html.escape(name)} {share:.0%}</title></rect>')
-        cx += w + gap
-    out.append('  </g>')
-
-    lx = PAD
-    for name, share, color in segs:
-        label = f"{name} {share:.0%}"
-        out.append(f'  <circle cx="{lx + 5}" cy="{bar_y + 30}" r="5" fill="{color}"/>')
-        out.append(f'  <text x="{lx + 16}" y="{bar_y + 35}" font-family="{mono}" font-size="12.5" fill="#cbd5e1">'
-                   f'{html.escape(label)}</text>')
-        lx += 16 + int(len(label) * 7.8) + 24
-    out.append('</svg>')
-    return "\n".join(out) + "\n"
+    out: dict[Path, str] = {}
+    for theme in svg_cards.THEMES:
+        sfx = theme.name
+        out[ASSETS / f"terminal-{sfx}.svg"] = svg_cards.render_terminal(theme, ASCII_LOGO, rows, stats, latest, langs)
+        out[ASSETS / f"stack-{sfx}.svg"] = svg_cards.render_stack(theme, STACK)
+        for work in WORKS:
+            out[ASSETS / f"work-{work['slug']}-{sfx}.svg"] = svg_cards.render_work(theme, work)
+    return out
 
 
 # ---------------------------------------------------------------- write
@@ -261,7 +272,7 @@ def main() -> None:
     articles = fetch_zenn_articles()
     if not articles:
         raise SystemExit("Zenn の記事が取得できませんでした。書き換えずに終了します。")
-    repo_count, weights = fetch_github(token)
+    repo_count, weights, since = fetch_github(token)
     count = str(len(articles))
     tiles = stat_tiles(articles, repo_count, today)
     segs = language_segments(weights)
@@ -269,27 +280,26 @@ def main() -> None:
     readme = README.read_text(encoding="utf-8")
     readme = replace_block(readme, "ZENN", render_readme_list(articles))
     readme = replace_block(readme, "ZENN-COUNT", count, inline=True)
+    readme = replace_block(readme, "WORKS", render_readme_works())
 
     site = SITE.read_text(encoding="utf-8")
     site = replace_block(site, "ZENN", render_site_cards(articles))
     site = replace_block(site, "ZENN-COUNT", count, inline=True)
     site = replace_block(site, "STATS", render_stats_html(tiles, segs))
 
-    stats = render_stats_svg(tiles, segs, today)
+    outputs = {README: readme, SITE: site, **render_readme_svgs(articles, repo_count, segs, since, today)}
 
     # 中身が変わったときだけ更新日を書き換える（日付だけの差分で毎日コミットしないため）
-    content_changed = (
-        readme != README.read_text(encoding="utf-8")
-        or site != SITE.read_text(encoding="utf-8")
-        or re.sub(r"updated \d{4}-\d{2}-\d{2}", "", stats)
-        != re.sub(r"updated \d{4}-\d{2}-\d{2}", "", STATS_SVG.read_text(encoding="utf-8") if STATS_SVG.exists() else "")
-    )
-    if not content_changed:
+    def current(path: Path) -> str | None:
+        return path.read_text(encoding="utf-8") if path.exists() else None
+
+    if all(current(path) == content for path, content in outputs.items()):
         print("変更なし")
         return
 
-    site = replace_block(site, "UPDATED", f"{today:%Y-%m-%d}", inline=True)
-    for path, content in ((README, readme), (SITE, site), (STATS_SVG, stats)):
+    outputs[SITE] = replace_block(site, "UPDATED", f"{today:%Y-%m-%d}", inline=True)
+    ASSETS.mkdir(parents=True, exist_ok=True)
+    for path, content in outputs.items():
         if write_if_changed(path, content):
             print(f"更新: {path.relative_to(ROOT)}")
 

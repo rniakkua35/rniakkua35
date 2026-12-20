@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 212" width="490" height="212" role="img" aria-labelledby="t d">
+  <title id="t">ねこにわ（game）</title>
+  <desc id="d">3匹の猫を庭でおせわする、スマホ向けの育成ゲーム。時間は現実の時刻で進みます</desc>
+  <clipPath id="win"><rect width="490" height="212" rx="12"/></clipPath>
+  <g clip-path="url(#win)">
+    <rect width="490" height="212" fill="#ffffff"/>
+    <rect width="490" height="34" fill="#f6f8fa"/>
+    <line x1="0" y1="33.5" x2="490" y2="33.5" stroke="#d0d7de"/>
+  </g>
+  <rect x="0.5" y="0.5" width="489" height="211" rx="11.5" fill="none" stroke="#d0d7de"/>
+  <circle cx="15.0" cy="17.0" r="5" fill="#ff5f57"/>
+  <circle cx="31.5" cy="17.0" r="5" fill="#febc2e"/>
+  <circle cx="48.0" cy="17.0" r="5" fill="#28c840"/>
+  <text x="64.0" y="21.3" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#818b98">~/works/neko-ikusei</text>
+  <text x="26" y="70" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.5" fill="#0e7490">GAME</text>
+  <text x="26" y="100" font-family="'Segoe UI', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', Meiryo, sans-serif" font-size="21" font-weight="700" fill="#1f2328">ねこにわ</text>
+  <text x="26" y="128" font-family="'Segoe UI', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', Meiryo, sans-serif" font-size="13.5" fill="#59636e">3匹の猫を庭でおせわする、スマホ向けの育成ゲーム。時間は現実の時</text>
+  <text x="26" y="148" font-family="'Segoe UI', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', Meiryo, sans-serif" font-size="13.5" fill="#59636e">刻で進みます</text>
+  <rect x="26.0" y="170" width="89.0" height="22" rx="11.0" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="70.5" y="185.1" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#59636e">JavaScript</text>
+  <rect x="123.0" y="170" width="144.2" height="22" rx="11.0" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="195.1" y="185.1" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#59636e">Cloudflare Workers</text>
+  <text x="464" y="185.5" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#0e7490">▶ play</text>
+</svg>
