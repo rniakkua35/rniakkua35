@@ -8,6 +8,7 @@ GitHub Actions が毎日実行する（.github/workflows/update-profile.yml）�
 書き換えるのは、次の目印で挟まれた部分だけ:
     <!-- ZENN:START --> ... <!-- ZENN:END -->              最新記事
     <!-- WORKS:START --> ... <!-- WORKS:END -->            作品カードの並び（README のみ）
+    <!-- STACK:START --> ... <!-- STACK:END -->            技術スタックの画像と代替テキスト（README のみ）
     <!-- ZENN-COUNT:START -->33<!-- ZENN-COUNT:END -->    記事数
     <!-- STATS:START --> ... <!-- STATS:END -->            統計（サイトのみ）
     <!-- UPDATED:START -->...<!-- UPDATED:END -->         更新日
@@ -137,6 +138,11 @@ def render_readme_works() -> str:
     return "\n\n".join(blocks)
 
 
+def render_readme_stack() -> str:
+    alt = "技術スタック。" + " / ".join(f"{name}: {'・'.join(items)}" for name, items in STACK)
+    return picture("stack", alt, "100%")
+
+
 def render_site_cards(articles: list[dict]) -> str:
     cards = []
     for a in articles[:SITE_LATEST]:
@@ -229,15 +235,19 @@ def render_readme_svgs(articles: list[dict], repo_count: int, segs: list[tuple[s
         ("Repos", f"{repo_count} public"),
     ]
     latest = None
+    last_login = "Last login: (none)"
     if articles:
         a = articles[0]
         latest = (f"{jst_date(a['published_at']):%m/%d}", short_title(a["title"]))
+        # sshd の表示の形。日時は Zenn に最後に投稿した日時（日が1桁なら空白で詰める）
+        d = dt.datetime.fromisoformat(a["published_at"]).astimezone(JST)
+        last_login = f"Last login: {d:%a %b} {d.day:>2} {d:%H:%M:%S %Y} from zenn.dev".replace("  ", " \u00a0")
     langs = [(SHORT_LANG.get(n, n), p, c) for n, p, c in segs]
 
     out: dict[Path, str] = {}
     for theme in svg_cards.THEMES:
         sfx = theme.name
-        out[ASSETS / f"terminal-{sfx}.svg"] = svg_cards.render_terminal(theme, ASCII_LOGO, rows, stats, latest, langs)
+        out[ASSETS / f"terminal-{sfx}.svg"] = svg_cards.render_terminal(theme, ASCII_LOGO, rows, stats, latest, langs, last_login)
         out[ASSETS / f"stack-{sfx}.svg"] = svg_cards.render_stack(theme, STACK)
         for work in WORKS:
             out[ASSETS / f"work-{work['slug']}-{sfx}.svg"] = svg_cards.render_work(theme, work)
@@ -281,6 +291,7 @@ def main() -> None:
     readme = replace_block(readme, "ZENN", render_readme_list(articles))
     readme = replace_block(readme, "ZENN-COUNT", count, inline=True)
     readme = replace_block(readme, "WORKS", render_readme_works())
+    readme = replace_block(readme, "STACK", render_readme_stack())
 
     site = SITE.read_text(encoding="utf-8")
     site = replace_block(site, "ZENN", render_site_cards(articles))

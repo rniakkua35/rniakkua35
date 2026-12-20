@@ -1,4 +1,4 @@
-<a href="https://rniakkua35.github.io/rniakkua35/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/terminal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/terminal-light.svg"><img src="docs/assets/readme/terminal-dark.svg" width="100%" alt="cvl@github — クラウドボトムエンジニア / Cloud × AI Agent。Now: インフラ構築・API 開発・IaC。Zenn の記事数、最新記事、公開リポジトリの言語を毎日自動で更新しています"></picture></a>
+<a href="https://rniakkua35.github.io/rniakkua35/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/terminal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/terminal-light.svg"><img src="docs/assets/readme/terminal-dark.svg" width="100%" alt="Tera Term で SSH 接続した端末で neofetch を実行した画面。cvl@cloud — Cloud × AI Agent。Now: インフラ構築・API 開発・IaC。Zenn の記事数、最新記事、公開リポジトリの言語を毎日自動で更新しています"></picture></a>
 
 <p align="center">
   <samp>
@@ -42,7 +42,9 @@
 
 ## <samp>~/stack</samp>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/stack-light.svg"><img src="docs/assets/readme/stack-dark.svg" width="100%" alt="技術スタック。AWS: S3・Lambda・API Gateway・EC2 / Google Cloud: Cloud Run・Cloud Storage・Artifact Registry・Secret Manager・IAM / OIDC / Azure: Azure OpenAI Service・Azure CLI / Edge: Cloudflare Workers・Firebase Hosting・Firebase Auth・GitHub Pages / 言語: Python (FastAPI)・TypeScript・JavaScript・React + Vite・HTML / CSS / AI Agent: Claude Code・Claude API・MCP・Claude Design・Claude Cowork・OpenAI API・Gemini / IaC・運用: Terraform・GitHub Actions・Docker・GA4・draw.io / サーバー: Rocky Linux / RHEL・OpenSSH・Postfix"></picture>
+<!-- STACK:START -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/stack-light.svg"><img src="docs/assets/readme/stack-dark.svg" width="100%" alt="技術スタック。aws: EC2・S3・Lambda・API Gateway・DynamoDB・Aurora / google-cloud: Compute Engine・Cloud Run・Cloud Storage・Artifact Registry・Secret Manager・IAM / OIDC / azure: Azure VM・Azure Monitor・Azure OpenAI Service・Azure CLI / edge: Cloudflare Workers・Firebase Hosting・Firebase Auth・GitHub Pages / lang: Python (FastAPI)・TypeScript・JavaScript・React + Vite・HTML / CSS / ai-agent: Claude Code・Claude API・MCP・Claude Design・Claude Cowork・OpenAI API・Gemini / iac-ops: Terraform・GitHub Actions・Docker・GA4・draw.io / server: Rocky Linux / RHEL・Windows Server・OpenSSH・Postfix・Squid"></picture>
+<!-- STACK:END -->
 
 <details>
 <summary><samp>~/off-the-cloud</samp></summary>

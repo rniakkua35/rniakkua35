@@ -27,11 +27,9 @@ ASCII_LOGO = r"""
 
 # ターミナル画像の右側。上から順に並ぶ（統計は update_profile.py がこの下に足す）
 PROFILE = [
-    ("Role", "クラウドボトムエンジニア"),
     ("Focus", "Cloud × AI Agent"),
     ("Uptime", None),  # GitHub を始めてからの期間。自動で計算する
     ("Now", "インフラ構築 · API 開発 · IaC"),
-    ("Next", "特に決めていない ― まず動かして確かめる"),
     ("Cloud", "AWS · Google Cloud · Azure"),
     ("IaC", "Terraform · GitHub Actions · Docker"),
     ("Agent", "Claude Code · Claude API · MCP"),
@@ -39,16 +37,17 @@ PROFILE = [
     ("Off", "サッカー · ランニング · 応用言語学"),
 ]
 
-# tree ~/stack の画像
+# tree ~/stack の画像。1行に入りきらない分は折り返す
 STACK = [
-    ("aws", ["S3", "Lambda", "API Gateway", "EC2"]),
-    ("google-cloud", ["Cloud Run", "Cloud Storage", "Artifact Registry", "Secret Manager", "IAM / OIDC"]),
-    ("azure", ["Azure OpenAI Service", "Azure CLI"]),
+    ("aws", ["EC2", "S3", "Lambda", "API Gateway", "DynamoDB", "Aurora"]),
+    ("google-cloud", ["Compute Engine", "Cloud Run", "Cloud Storage", "Artifact Registry", "Secret Manager",
+                      "IAM / OIDC"]),
+    ("azure", ["Azure VM", "Azure Monitor", "Azure OpenAI Service", "Azure CLI"]),
     ("edge", ["Cloudflare Workers", "Firebase Hosting", "Firebase Auth", "GitHub Pages"]),
     ("lang", ["Python (FastAPI)", "TypeScript", "JavaScript", "React + Vite", "HTML / CSS"]),
     ("ai-agent", ["Claude Code", "Claude API", "MCP", "Claude Design", "Claude Cowork", "OpenAI API", "Gemini"]),
     ("iac-ops", ["Terraform", "GitHub Actions", "Docker", "GA4", "draw.io"]),
-    ("server", ["Rocky Linux / RHEL", "OpenSSH", "Postfix"]),
+    ("server", ["Rocky Linux / RHEL", "Windows Server", "OpenSSH", "Postfix", "Squid"]),
 ]
 
 # 作品カード。featured は横長のカードになる。url はカード全体のリンク先（README 側で使う）
