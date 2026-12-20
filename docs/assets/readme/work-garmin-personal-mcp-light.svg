@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232" role="img" aria-labelledby="t d">
+  <title id="t">garmin-personal-mcp（mcp server）</title>
+  <desc id="d">Garmin Connect の公式 Personal API（読み取り専用）で、HRV・睡眠・Body Battery・VO2max などを Claude から読めるようにするローカル MCP サーバー。通信はこの PC と Garmin の間だけ</desc>
+  <clipPath id="win"><rect width="1000" height="232" rx="12"/></clipPath>
+  <g clip-path="url(#win)">
+    <rect width="1000" height="232" fill="#ffffff"/>
+    <rect width="1000" height="34" fill="#f6f8fa"/>
+    <line x1="0" y1="33.5" x2="1000" y2="33.5" stroke="#d0d7de"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="231" rx="11.5" fill="none" stroke="#d0d7de"/>
+  <circle cx="15.0" cy="17.0" r="5" fill="#ff5f57"/>
+  <circle cx="31.5" cy="17.0" r="5" fill="#febc2e"/>
+  <circle cx="48.0" cy="17.0" r="5" fill="#28c840"/>
+  <text x="64.0" y="21.3" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#818b98">~/works/garmin-personal-mcp</text>
+  <text x="26" y="70" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.5" fill="#0e7490">MCP SERVER</text>
+  <text x="26" y="100" font-family="'Segoe UI', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', Meiryo, sans-serif" font-size="21" font-weight="700" fill="#1f2328">garmin-personal-mcp</text>
+  <text x="26" y="128" font-family="'Segoe UI', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', Meiryo, sans-serif" font-size="13.5" fill="#59636e">Garmin Connect の公式 Personal API（読み取り専用）で、HRV・睡眠・Body</text>
+  <text x="26" y="148" font-family="'Segoe UI', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', Meiryo, sans-serif" font-size="13.5" fill="#59636e">Battery・VO2max などを Claude から読めるようにするローカル MCP サーバー。通</text>
+  <text x="26" y="168" font-family="'Segoe UI', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', Meiryo, sans-serif" font-size="13.5" fill="#59636e">信はこの PC と Garmin の間だけ</text>
+  <rect x="26.0" y="190" width="61.4" height="22" rx="11.0" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="56.7" y="205.1" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#59636e">Python</text>
+  <rect x="95.4" y="190" width="40.7" height="22" rx="11.0" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="115.8" y="205.1" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#59636e">MCP</text>
+  <rect x="144.1" y="190" width="95.9" height="22" rx="11.0" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="192.1" y="205.1" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#59636e">Claude Code</text>
+  <text x="546" y="205.5" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#0e7490">↗ github</text>
+  <rect x="600" y="54" width="374" height="158" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="620" y="82" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#818b98"># tools (read-only)</text>
+  <rect x="620.0" y="102" width="6" height="6" rx="1" fill="#0e7490"/>
+  <text x="634.0" y="110" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1f2328">get_recovery_status</text>
+  <rect x="620.0" y="126" width="6" height="6" rx="1" fill="#0e7490"/>
+  <text x="634.0" y="134" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1f2328">get_hrv</text>
+  <rect x="620.0" y="150" width="6" height="6" rx="1" fill="#0e7490"/>
+  <text x="634.0" y="158" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1f2328">get_sleep</text>
+  <rect x="620.0" y="174" width="6" height="6" rx="1" fill="#0e7490"/>
+  <text x="634.0" y="182" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1f2328">get_body_battery</text>
+  <rect x="807.0" y="102" width="6" height="6" rx="1" fill="#0e7490"/>
+  <text x="821.0" y="110" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1f2328">get_stress</text>
+  <rect x="807.0" y="126" width="6" height="6" rx="1" fill="#0e7490"/>
+  <text x="821.0" y="134" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1f2328">get_vo2max</text>
+  <rect x="807.0" y="150" width="6" height="6" rx="1" fill="#0e7490"/>
+  <text x="821.0" y="158" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1f2328">list_activities</text>
+</svg>

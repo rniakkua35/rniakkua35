@@ -352,3 +352,9 @@ strong { color: var(--text); font-weight: 700; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* 横に2枠ぶん使う作品カード。1列になる幅では普通の幅に戻す */
+.work-wide { grid-column: span 2; }
+@media (max-width: 640px) {
+  .work-wide { grid-column: auto; }
+}
