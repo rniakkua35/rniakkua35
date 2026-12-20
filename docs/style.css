@@ -132,8 +132,7 @@ strong { color: var(--text); font-weight: 700; }
   background: linear-gradient(180deg, #f1f5f9 30%, #94a3b8);
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-.role { margin: 20px 0 0; font-size: 20px; font-weight: 700; }
-.role-en { margin-left: 10px; font-family: var(--font-display); font-weight: 500; color: var(--cyan-soft); }
+.role { margin: 20px 0 0; font-family: var(--font-display); font-size: 20px; font-weight: 500; color: var(--cyan-soft); }
 .lead { margin: 12px 0 0; font-size: 17px; color: var(--text-2); }
 .br-sp { display: none; }
 
@@ -240,16 +239,6 @@ strong { color: var(--text); font-weight: 700; }
   background: rgb(34 211 238 / 0.08);
   border: 1px solid rgb(34 211 238 / 0.25);
 }
-.next {
-  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
-  margin: 24px 0 0; padding: 18px 24px;
-  border: 1px dashed var(--line-strong); border-radius: var(--radius);
-  color: var(--text-2);
-}
-.next-label {
-  font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-  padding: 2px 10px; border-radius: 999px; color: var(--violet); border: 1px solid rgb(167 139 250 / 0.45);
-}
 
 /* skills */
 .skills { margin: 0; display: grid; gap: 0; border-top: 1px solid var(--line); }
@@ -337,7 +326,6 @@ strong { color: var(--text); font-weight: 700; }
   .hero { padding: 64px 0 72px; }
   .section { padding: 72px 0; }
   .br-sp { display: inline; }
-  .role-en { display: block; margin: 4px 0 0; }
   .now-grid, .works, .posts { grid-template-columns: 1fr; }
   .skill-row { grid-template-columns: 1fr; gap: 10px; }
   .stat-tiles { grid-template-columns: repeat(2, 1fr); }
