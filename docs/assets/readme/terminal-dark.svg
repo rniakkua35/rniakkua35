@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 556" width="1000" height="556" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 578" width="1000" height="578" role="img" aria-labelledby="t d">
   <title id="t">cvl のプロフィール（Tera Term で SSH 接続した端末の画面）</title>
-  <desc id="d">Focus: Cloud × AI Agent / Uptime: 5 years, 3 months / Now: インフラ構築 · API 開発 · IaC / Cloud: AWS · Google Cloud · Azure / IaC: Terraform · GitHub Actions · Docker / Agent: Claude Code · Claude API · MCP / Edge: Cloudflare Workers · Firebase / Off: サッカー · ランニング · 応用言語学 / Zenn: 39 articles · 14 in 30 days / Repos: 7 public / Latest: 12/20 Claude API と Bedrock（runtime / mantle）の違い / Langs: Python 50%、HTML 19%、JS 11%、HCL 10%、Other 11%</desc>
+  <desc id="d">Focus: Cloud × AI Agent / Uptime: 5 years, 3 months / Now: インフラ構築 · API 開発 · IaC / Cloud: AWS · Google Cloud · Azure / IaC: Terraform · GitHub Actions · Docker / Agent: Claude Code · Claude API · MCP / Edge: Cloudflare Workers · Firebase / Off: サッカー · ランニング · 応用言語学 / Zenn: 40 articles · 15 in 30 days / Repos: 7 public / YouTube: @tameshimu · 4 videos · 3 shorts / Latest: 12/21 Garmin 公式 Personal API でローカル MCP サーバーを作る / Langs: Python 50%、HTML 19%、JS 11%、HCL 10%、Other 11%</desc>
   <style>
     .cur{animation:b 1.1s steps(1,end) infinite}
     @keyframes b{50%{opacity:0}}
     @media (prefers-reduced-motion: reduce){.cur{animation:none}}
   </style>
   <defs><linearGradient id="art" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="370" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
-  <clipPath id="win"><rect width="1000" height="556" rx="8"/></clipPath>
+  <clipPath id="win"><rect width="1000" height="578" rx="8"/></clipPath>
   <g clip-path="url(#win)">
-    <rect width="1000" height="556" fill="#0c0c0c"/>
+    <rect width="1000" height="578" fill="#0c0c0c"/>
     <rect width="1000" height="32" fill="#202020"/>
     <rect y="32" width="1000" height="22" fill="#2b2b2b"/>
     <line x1="0" y1="53.5" x2="1000" y2="53.5" stroke="#3a3a3a"/>
   </g>
-  <rect x="0.5" y="0.5" width="999" height="555" rx="7.5" fill="none" stroke="#3f3f3f"/>
+  <rect x="0.5" y="0.5" width="999" height="577" rx="7.5" fill="none" stroke="#3f3f3f"/>
   <rect x="11" y="9.0" width="14" height="14" rx="3" fill="#0c0c0c" stroke="#22d3ee"/>
   <path d="M14.5 13.5 L17.5 16.0 L14.5 18.5 M18.5 19.0 H21.5" stroke="#22d3ee" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="35" y="20.2" font-family="'Segoe UI', 'Yu Gothic UI', 'Meiryo UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="12" fill="#ffffff">cvl@cloud:~ - Tera Term VT</text>
@@ -22,31 +22,31 @@
   <path d="M926.0 11.0 H936.0 V21.0 H926.0 Z" stroke="#d6d6d6" stroke-width="1" fill="none"/>
   <path d="M972.0 11.0 L982.0 21.0 M982.0 11.0 L972.0 21.0" stroke="#d6d6d6" stroke-width="1" fill="none"/>
   <text x="10" y="47.2" font-family="'Segoe UI', 'Yu Gothic UI', 'Meiryo UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="12" fill="#e8e8e8">ファイル(F)    編集(E)    設定(S)    コントロール(O)    ウィンドウ(W)    ヘルプ(H)</text>
-  <rect x="991" y="279.9" width="4" height="266.1" rx="2" fill="#5c5c5c"/>
+  <rect x="991" y="289.8" width="4" height="278.2" rx="2" fill="#5c5c5c"/>
   <clipPath id="typing"><rect x="165.0" y="88" width="69.2" height="26"><animate attributeName="width" values="0.0;0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;69.2" keyTimes="0.000;0.446;0.515;0.584;0.653;0.723;0.792;0.861;0.931;1.000" calcMode="discrete" dur="1.01s" fill="freeze"/></rect></clipPath>
   <g font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14">
-    <text x="40" y="84" fill="#a8a8a8">Last login: Sun Dec 20 11:42:09 2026 from zenn.dev</text>
+    <text x="40" y="84" fill="#a8a8a8">Last login: Mon Dec 21 13:43:58 2026 from zenn.dev</text>
     <text x="40" y="106" textLength="117.6" lengthAdjust="spacing"><tspan fill="#ececec">[</tspan><tspan fill="#22d3ee">cvl@cloud</tspan> <tspan fill="#a78bfa">~</tspan><tspan fill="#ececec">]$</tspan></text>
     <text x="166.0" y="106" fill="#ececec" clip-path="url(#typing)" textLength="67.2" lengthAdjust="spacing">neofetch</text>
   </g>
   <g font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="url(#art)"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.710;1" dur="1.55s" fill="freeze"/>
-    <text x="40" y="205.0">                                         .=*#=.</text>
-    <text x="40" y="218.5">                                         #@@@@%</text>
-    <text x="40" y="232.0">                                         @@@@@@</text>
-    <text x="40" y="245.5">                                         @@@@@@</text>
-    <text x="40" y="259.0">                                         @@@@@@</text>
-    <text x="40" y="272.5">       :-======:     .-=:        :==:    @@@@@@</text>
-    <text x="40" y="286.0">    :*%@@@@@@@@@@*- -@@@@%.     *@@@@*   @@@@@@</text>
-    <text x="40" y="299.5">  :#@@@@@@@@@@@@@@@*=@@@@@#    =@@@@@%   @@@@@@</text>
-    <text x="40" y="313.0"> :%@@@@@%*===*%@@@@+ #@@@@@+  :@@@@@@:   @@@@@@</text>
-    <text x="40" y="326.5">.%@@@@@+.      :=-.  .%@@@@@-.%@@@@@=    @@@@@@</text>
-    <text x="40" y="340.0">-@@@@@*               -@@@@@%#@@@@@*     @@@@@@</text>
-    <text x="40" y="353.5">-@@@@@*                +@@@@@@@@@@%.     @@@@@@</text>
-    <text x="40" y="367.0">.%@@@@@=       .::.    .#@@@@@@@@@:      @@@@@@</text>
-    <text x="40" y="380.5"> -@@@@@@%+=:-=#@@@@-    :%@@@@@@@=       @@@@@@</text>
-    <text x="40" y="394.0">  :%@@@@@@@@@@@@@@@*     -@@@@@@#        @@@@@@</text>
-    <text x="40" y="407.5">    -*@@@@@@@@@@@%=.      *@@@@%.        *@@@@#</text>
-    <text x="40" y="421.0">      .:=+###*=-.          :==-.          -==-.</text>
+    <text x="40" y="216.0">                                         .=*#=.</text>
+    <text x="40" y="229.5">                                         #@@@@%</text>
+    <text x="40" y="243.0">                                         @@@@@@</text>
+    <text x="40" y="256.5">                                         @@@@@@</text>
+    <text x="40" y="270.0">                                         @@@@@@</text>
+    <text x="40" y="283.5">       :-======:     .-=:        :==:    @@@@@@</text>
+    <text x="40" y="297.0">    :*%@@@@@@@@@@*- -@@@@%.     *@@@@*   @@@@@@</text>
+    <text x="40" y="310.5">  :#@@@@@@@@@@@@@@@*=@@@@@#    =@@@@@%   @@@@@@</text>
+    <text x="40" y="324.0"> :%@@@@@%*===*%@@@@+ #@@@@@+  :@@@@@@:   @@@@@@</text>
+    <text x="40" y="337.5">.%@@@@@+.      :=-.  .%@@@@@-.%@@@@@=    @@@@@@</text>
+    <text x="40" y="351.0">-@@@@@*               -@@@@@%#@@@@@*     @@@@@@</text>
+    <text x="40" y="364.5">-@@@@@*                +@@@@@@@@@@%.     @@@@@@</text>
+    <text x="40" y="378.0">.%@@@@@=       .::.    .#@@@@@@@@@:      @@@@@@</text>
+    <text x="40" y="391.5"> -@@@@@@%+=:-=#@@@@-    :%@@@@@@@=       @@@@@@</text>
+    <text x="40" y="405.0">  :%@@@@@@@@@@@@@@@*     -@@@@@@#        @@@@@@</text>
+    <text x="40" y="418.5">    -*@@@@@@@@@@@%=.      *@@@@%.        *@@@@#</text>
+    <text x="40" y="432.0">      .:=+###*=-.          :==-.          -==-.</text>
   </g>
   <g font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14">
     <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.735;1" dur="1.70s" fill="freeze"/><text x="404" y="148" font-weight="700"><tspan fill="#22d3ee">cvl</tspan><tspan fill="#ececec">@</tspan><tspan fill="#22d3ee">cloud</tspan></text></g>
@@ -60,14 +60,15 @@
     <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.782;1" dur="2.06s" fill="freeze"/><text x="404" y="324" fill="#22d3ee">Edge</text><text x="488" y="324"><tspan fill="#ececec">Cloudflare Workers</tspan><tspan fill="#6f6f6f"> · </tspan><tspan fill="#ececec">Firebase</tspan></text></g>
     <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.786;1" dur="2.10s" fill="freeze"/><text x="404" y="346" fill="#22d3ee">Off</text><text x="488" y="346"><tspan fill="#ececec">サッカー</tspan><tspan fill="#6f6f6f"> · </tspan><tspan fill="#ececec">ランニング</tspan><tspan fill="#6f6f6f"> · </tspan><tspan fill="#ececec">応用言語学</tspan></text></g>
     <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.791;1" dur="2.15s" fill="freeze"/><text x="404" y="367" font-size="12" fill="#6f6f6f">stats</text><line x1="450.0" y1="362.5" x2="960" y2="362.5" stroke="#3a3a3a" stroke-dasharray="2 4"/></g>
-    <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.795;1" dur="2.20s" fill="freeze"/><text x="404" y="390" fill="#22d3ee">Zenn</text><text x="488" y="390"><tspan fill="#ececec">39 articles</tspan><tspan fill="#6f6f6f"> · </tspan><tspan fill="#ececec">14 in 30 days</tspan></text></g>
+    <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.795;1" dur="2.20s" fill="freeze"/><text x="404" y="390" fill="#22d3ee">Zenn</text><text x="488" y="390"><tspan fill="#ececec">40 articles</tspan><tspan fill="#6f6f6f"> · </tspan><tspan fill="#ececec">15 in 30 days</tspan></text></g>
     <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.799;1" dur="2.24s" fill="freeze"/><text x="404" y="412" fill="#22d3ee">Repos</text><text x="488" y="412"><tspan fill="#ececec">7 public</tspan></text></g>
-    <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.803;1" dur="2.29s" fill="freeze"/><text x="404" y="434" fill="#22d3ee">Latest</text><text x="488" y="434"><tspan fill="#6f6f6f">12/20</tspan><tspan fill="#ececec">  Claude API と Bedrock（runtime / mantle）の違い</tspan></text></g>
-    <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.807;1" dur="2.33s" fill="freeze"/><text x="404" y="456" fill="#22d3ee">Langs</text><rect x="488.0" y="446.5" width="9" height="9" rx="2" fill="#0ea5e9"/><text x="503.0" y="456" font-size="12.5" fill="#a8a8a8">Python 50%</text><rect x="592.0" y="446.5" width="9" height="9" rx="2" fill="#8b5cf6"/><text x="607.0" y="456" font-size="12.5" fill="#a8a8a8">HTML 19%</text><rect x="681.0" y="446.5" width="9" height="9" rx="2" fill="#d97706"/><text x="696.0" y="456" font-size="12.5" fill="#a8a8a8">JS 11%</text><rect x="755.0" y="446.5" width="9" height="9" rx="2" fill="#db2777"/><text x="770.0" y="456" font-size="12.5" fill="#a8a8a8">HCL 10%</text><rect x="836.5" y="446.5" width="9" height="9" rx="2" fill="#64748b"/><text x="851.5" y="456" font-size="12.5" fill="#a8a8a8">Other 11%</text></g>
-    <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.811;1" dur="2.38s" fill="freeze"/><rect x="404" y="466" width="26" height="14" fill="#767676"/><rect x="434" y="466" width="26" height="14" fill="#e74856"/><rect x="464" y="466" width="26" height="14" fill="#16c60c"/><rect x="494" y="466" width="26" height="14" fill="#f9f1a5"/><rect x="524" y="466" width="26" height="14" fill="#3b78ff"/><rect x="554" y="466" width="26" height="14" fill="#b4009e"/><rect x="584" y="466" width="26" height="14" fill="#61d6d6"/><rect x="614" y="466" width="26" height="14" fill="#f2f2f2"/></g>
+    <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.803;1" dur="2.29s" fill="freeze"/><text x="404" y="434" fill="#22d3ee">YouTube</text><text x="488" y="434"><tspan fill="#ececec">@tameshimu</tspan><tspan fill="#6f6f6f"> · </tspan><tspan fill="#ececec">4 videos</tspan><tspan fill="#6f6f6f"> · </tspan><tspan fill="#ececec">3 shorts</tspan></text></g>
+    <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.807;1" dur="2.33s" fill="freeze"/><text x="404" y="456" fill="#22d3ee">Latest</text><text x="488" y="456"><tspan fill="#6f6f6f">12/21</tspan><tspan fill="#ececec">  Garmin 公式 Personal API でローカル MCP サーバーを…</tspan></text></g>
+    <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.811;1" dur="2.38s" fill="freeze"/><text x="404" y="478" fill="#22d3ee">Langs</text><rect x="488.0" y="468.5" width="9" height="9" rx="2" fill="#0ea5e9"/><text x="503.0" y="478" font-size="12.5" fill="#a8a8a8">Python 50%</text><rect x="592.0" y="468.5" width="9" height="9" rx="2" fill="#8b5cf6"/><text x="607.0" y="478" font-size="12.5" fill="#a8a8a8">HTML 19%</text><rect x="681.0" y="468.5" width="9" height="9" rx="2" fill="#d97706"/><text x="696.0" y="478" font-size="12.5" fill="#a8a8a8">JS 11%</text><rect x="755.0" y="468.5" width="9" height="9" rx="2" fill="#db2777"/><text x="770.0" y="478" font-size="12.5" fill="#a8a8a8">HCL 10%</text><rect x="836.5" y="468.5" width="9" height="9" rx="2" fill="#64748b"/><text x="851.5" y="478" font-size="12.5" fill="#a8a8a8">Other 11%</text></g>
+    <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.814;1" dur="2.42s" fill="freeze"/><rect x="404" y="488" width="26" height="14" fill="#767676"/><rect x="434" y="488" width="26" height="14" fill="#e74856"/><rect x="464" y="488" width="26" height="14" fill="#16c60c"/><rect x="494" y="488" width="26" height="14" fill="#f9f1a5"/><rect x="524" y="488" width="26" height="14" fill="#3b78ff"/><rect x="554" y="488" width="26" height="14" fill="#b4009e"/><rect x="584" y="488" width="26" height="14" fill="#61d6d6"/><rect x="614" y="488" width="26" height="14" fill="#f2f2f2"/></g>
   </g>
-  <g font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.825;1" dur="2.57s" fill="freeze"/>
-    <text x="40" y="526" textLength="117.6" lengthAdjust="spacing"><tspan fill="#ececec">[</tspan><tspan fill="#22d3ee">cvl@cloud</tspan> <tspan fill="#a78bfa">~</tspan><tspan fill="#ececec">]$</tspan></text>
-    <rect class="cur" x="166.0" y="513" width="8.4" height="17" fill="#ececec" opacity="0.85"/>
+  <g font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.828;1" dur="2.62s" fill="freeze"/>
+    <text x="40" y="548" textLength="117.6" lengthAdjust="spacing"><tspan fill="#ececec">[</tspan><tspan fill="#22d3ee">cvl@cloud</tspan> <tspan fill="#a78bfa">~</tspan><tspan fill="#ececec">]$</tspan></text>
+    <rect class="cur" x="166.0" y="535" width="8.4" height="17" fill="#ececec" opacity="0.85"/>
   </g>
 </svg>

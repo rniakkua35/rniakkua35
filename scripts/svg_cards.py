@@ -507,3 +507,103 @@ def render_work(t: Theme, work: dict) -> str:
                        f'{esc(tool)}</text>')
     out.append('</svg>')
     return "\n".join(out) + "\n"
+
+
+# ---------------------------------------------------------------- youtube
+
+def render_channel(t: Theme, ch: dict, rows: list[tuple[str, str]]) -> str:
+    """YouTube チャンネルの横長カード。左にチャンネルの説明、右に動画の数などの表を置く。"""
+    W, PAD = 1000, 26
+    desc_size, desc_lh = 13.5, 20
+    desc_w = 520
+    lines = wrap(ch["desc"], desc_size, desc_w, 3)
+    top = COMPACT_TOP
+    y_kind, y_name, y_desc = top + 38, top + 68, top + 96
+    y_foot = y_desc + (len(lines) - 1) * desc_lh + 22
+    H = y_foot + 22 + 20
+
+    label = f'{ch["name"]}（YouTube チャンネル {ch["handle"]}）'
+    desc = ch["desc"] + " / " + " / ".join(f"{k}: {v}" for k, v in rows)
+    out = svg_open(W, H, label, desc)
+    frame, top = window(t, W, H, f'cvl@cloud:~/youtube/{ch["handle"]}', compact=True)
+    out += frame
+    out.append(f'  <text x="{PAD}" y="{y_kind}" font-family="{MONO}" font-size="11.5" letter-spacing="1.5" '
+               f'fill="{t.cyan}">{esc(ch["kind"].upper())}</text>')
+    out.append(f'  <text x="{PAD}" y="{y_name}" font-family="{SANS}" font-size="21" font-weight="700" '
+               f'fill="{t.text}">{esc(ch["name"])}</text>')
+    handle_x = PAD + text_width(ch["name"], 21) + 14
+    out.append(f'  <text x="{handle_x:.1f}" y="{y_name}" font-family="{MONO}" font-size="13.5" '
+               f'fill="{t.muted}">{esc(ch["handle"])}</text>')
+    for i, line in enumerate(lines):
+        out.append(f'  <text x="{PAD}" y="{y_desc + i * desc_lh}" font-family="{SANS}" font-size="{desc_size}" '
+                   f'fill="{t.sub}">{esc(line)}</text>')
+    chip_parts, _ = chips(t, ch["tags"], PAD, y_foot)
+    out += chip_parts
+    out.append(f'  <text x="{PAD + desc_w}" y="{y_foot + 15.5}" text-anchor="end" font-family="{MONO}" font-size="13" '
+               f'font-weight="700" fill="{t.cyan}">{esc(ch["cta"])}</text>')
+
+    # 右側：動画とショートの数、最後に投稿した日
+    px, py, pw = 600, top + 20, W - 600 - PAD
+    ph = H - py - 20
+    out.append(f'  <rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="6" fill="{t.panel}" stroke="{t.panel_border}"/>')
+    out.append(f'  <text x="{px + 20}" y="{py + 28}" font-family="{MONO}" font-size="12" fill="{t.muted}"># uploads</text>')
+    for i, (key, value) in enumerate(rows):
+        ry = py + 58 + i * 26
+        out.append(f'  <rect x="{px + 20}" y="{ry - 8}" width="6" height="6" rx="1" fill="{t.cyan}"/>')
+        out.append(f'  <text x="{px + 34}" y="{ry}" font-family="{MONO}" font-size="12.5" fill="{t.cyan}">{esc(key)}</text>')
+        out.append(f'  <text x="{px + 120}" y="{ry}" font-family="{MONO}" font-size="12.5" fill="{t.text}">{esc(value)}</text>')
+    out.append('</svg>')
+    return "\n".join(out) + "\n"
+
+
+def split_title(title: str) -> tuple[str, str]:
+    """「本題｜副題」「本題【副題】」を (本題, 副題) に分ける。分けられなければ副題は空。"""
+    main, sep, sub = title.partition("｜")
+    if not sep:
+        main, sep, sub = title.partition("【")
+        sub = sep + sub
+    main, sub = main.strip(), sub.strip()
+    return (main, sub) if main and sub else (title, "")
+
+
+def render_video(t: Theme, video: dict, date: str, thumb_b64: str) -> str:
+    """動画1本のカード。README で3枚を横に並べる。
+
+    サムネイルは base64 で埋め込む（<img> で表示される SVG は外の画像を読めないため）。
+    YouTube の hqdefault は 480×360 で、16:9 の動画は上下に黒い帯が入っている。
+    16:9 の枠に slice で収めると、その帯がちょうど切り落とされる。"""
+    W, PAD = 400, 14
+    top = COMPACT_TOP
+    tx, ty, tw = PAD, top + PAD, W - PAD * 2
+    th = tw * 9 / 16
+    title_size, title_lh = 17, 24
+    # 本題と副題がそれぞれ1行に収まるなら、そこで改行して副題を薄くする
+    main, sub = split_title(video["title"])
+    if sub and all(text_width(s, title_size) <= tw - 4 for s in (main, sub)):
+        lines, sub_line = [main], sub
+    else:
+        lines, sub_line = wrap(video["title"], title_size, tw - 4, 2), None
+    y_title = ty + th + 30
+    y_foot = y_title + title_lh + 32  # タイトルが1行でも2行ぶん空ける（3枚の高さをそろえる）
+    H = y_foot + 18
+
+    out = svg_open(W, H, video["title"], f'{date} 公開の動画: {video["title"]}')
+    frame, top = window(t, W, H, f'cvl@cloud:~/youtube/{video["id"]}', compact=True)
+    out += frame
+    out.append(f'  <clipPath id="thumb"><rect x="{tx}" y="{ty}" width="{tw}" height="{th:.2f}" rx="6"/></clipPath>')
+    out.append(f'  <rect x="{tx}" y="{ty}" width="{tw}" height="{th:.2f}" rx="6" fill="#000000"/>')
+    out.append(f'  <image x="{tx}" y="{ty}" width="{tw}" height="{th:.2f}" preserveAspectRatio="xMidYMid slice" '
+               f'clip-path="url(#thumb)" href="data:image/jpeg;base64,{thumb_b64}"/>')
+    out.append(f'  <rect x="{tx + 0.5}" y="{ty + 0.5}" width="{tw - 1}" height="{th - 1:.2f}" rx="5.5" fill="none" '
+               f'stroke="{t.panel_border}"/>')
+    for i, line in enumerate(lines):
+        out.append(f'  <text x="{tx + 2}" y="{y_title + i * title_lh}" font-family="{SANS}" font-size="{title_size}" '
+                   f'font-weight="700" fill="{t.text}">{esc(line)}</text>')
+    if sub_line:
+        out.append(f'  <text x="{tx + 2}" y="{y_title + title_lh}" font-family="{SANS}" font-size="{title_size - 2}" '
+                   f'fill="{t.sub}">{esc(sub_line)}</text>')
+    out.append(f'  <text x="{tx + 2}" y="{y_foot}" font-family="{MONO}" font-size="12.5" fill="{t.muted}">{esc(date)}</text>')
+    out.append(f'  <text x="{W - PAD - 2}" y="{y_foot}" text-anchor="end" font-family="{MONO}" font-size="13" '
+               f'font-weight="700" fill="{t.cyan}">▶ watch</text>')
+    out.append('</svg>')
+    return "\n".join(out) + "\n"
