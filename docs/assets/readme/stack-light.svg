@@ -1,46 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 403" width="1000" height="403" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 429" width="1000" height="429" role="img" aria-labelledby="t d">
   <title id="t">cvl の技術スタック</title>
-  <desc id="d">aws: S3, Lambda, API Gateway, EC2 / google-cloud: Cloud Run, Cloud Storage, Artifact Registry, Secret Manager, IAM / OIDC / azure: Azure OpenAI Service, Azure CLI / edge: Cloudflare Workers, Firebase Hosting, Firebase Auth, GitHub Pages / lang: Python (FastAPI), TypeScript, JavaScript, React + Vite, HTML / CSS / ai-agent: Claude Code, Claude API, MCP, Claude Design, Claude Cowork, OpenAI API, Gemini / iac-ops: Terraform, GitHub Actions, Docker, GA4, draw.io / server: Rocky Linux / RHEL, OpenSSH, Postfix</desc>
-  <clipPath id="win"><rect width="1000" height="403" rx="14"/></clipPath>
+  <desc id="d">aws: EC2, S3, Lambda, API Gateway, DynamoDB, Aurora / google-cloud: Compute Engine, Cloud Run, Cloud Storage, Artifact Registry, Secret Manager, IAM / OIDC / azure: Azure VM, Azure Monitor, Azure OpenAI Service, Azure CLI / edge: Cloudflare Workers, Firebase Hosting, Firebase Auth, GitHub Pages / lang: Python (FastAPI), TypeScript, JavaScript, React + Vite, HTML / CSS / ai-agent: Claude Code, Claude API, MCP, Claude Design, Claude Cowork, OpenAI API, Gemini / iac-ops: Terraform, GitHub Actions, Docker, GA4, draw.io / server: Rocky Linux / RHEL, Windows Server, OpenSSH, Postfix, Squid</desc>
+  <clipPath id="win"><rect width="1000" height="429" rx="8"/></clipPath>
   <g clip-path="url(#win)">
-    <rect width="1000" height="403" fill="#ffffff"/>
-    <rect width="1000" height="40" fill="#f6f8fa"/>
-    <line x1="0" y1="39.5" x2="1000" y2="39.5" stroke="#d0d7de"/>
+    <rect width="1000" height="429" fill="#ffffff"/>
+    <rect width="1000" height="32" fill="#f3f3f3"/>
+    <rect y="32" width="1000" height="22" fill="#fbfbfb"/>
+    <line x1="0" y1="53.5" x2="1000" y2="53.5" stroke="#e3e3e3"/>
   </g>
-  <rect x="0.5" y="0.5" width="999" height="402" rx="13.5" fill="none" stroke="#d0d7de"/>
-  <circle cx="18.0" cy="20.0" r="6" fill="#ff5f57"/>
-  <circle cx="37.8" cy="20.0" r="6" fill="#febc2e"/>
-  <circle cx="57.6" cy="20.0" r="6" fill="#28c840"/>
-  <text x="500.0" y="24.7" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#818b98">~/stack — tree</text>
+  <rect x="0.5" y="0.5" width="999" height="428" rx="7.5" fill="none" stroke="#c4c4c4"/>
+  <rect x="11" y="9.0" width="14" height="14" rx="3" fill="#0c0c0c" stroke="#0e7490"/>
+  <path d="M14.5 13.5 L17.5 16.0 L14.5 18.5 M18.5 19.0 H21.5" stroke="#22d3ee" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="35" y="20.2" font-family="'Segoe UI', 'Yu Gothic UI', 'Meiryo UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="12" fill="#1f1f1f">cvl@cloud:~ - Tera Term VT</text>
+  <path d="M880.0 16.5 H890.0" stroke="#1f1f1f" stroke-width="1" fill="none"/>
+  <path d="M926.0 11.0 H936.0 V21.0 H926.0 Z" stroke="#1f1f1f" stroke-width="1" fill="none"/>
+  <path d="M972.0 11.0 L982.0 21.0 M982.0 11.0 L972.0 21.0" stroke="#1f1f1f" stroke-width="1" fill="none"/>
+  <text x="10" y="47.2" font-family="'Segoe UI', 'Yu Gothic UI', 'Meiryo UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="12" fill="#1f1f1f">ファイル(F)    編集(E)    設定(S)    コントロール(O)    ウィンドウ(W)    ヘルプ(H)</text>
+  <rect x="991" y="222.8" width="4" height="196.2" rx="2" fill="#b8b8b8"/>
   <g font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">
-    <text x="40" y="80" textLength="97.2" lengthAdjust="spacing"><tspan fill="#0e7490">cvl@cloud</tspan><tspan fill="#818b98">:</tspan><tspan fill="#6d28d9">~</tspan><tspan fill="#818b98">$</tspan> </text>
-    <text x="145.3" y="80" fill="#1f2328">tree ~/stack</text>
-    <text x="40" y="114" fill="#6d28d9" font-weight="700">~/stack</text>
-    <path d="M48 121 V325.5" stroke="#d0d7de" stroke-width="1.5" fill="none"/>
-    <path d="M48 136.5 H74" stroke="#d0d7de" stroke-width="1.5" fill="none"/>
-    <text x="84" y="141" fill="#0e7490" font-weight="700">aws/</text>
-    <text x="236" y="141"><tspan fill="#1f2328">S3</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Lambda</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">API Gateway</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">EC2</tspan></text>
-    <path d="M48 163.5 H74" stroke="#d0d7de" stroke-width="1.5" fill="none"/>
-    <text x="84" y="168" fill="#0e7490" font-weight="700">google-cloud/</text>
-    <text x="236" y="168"><tspan fill="#1f2328">Cloud Run</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Cloud Storage</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Artifact Registry</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Secret Manager</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">IAM / OIDC</tspan></text>
-    <path d="M48 190.5 H74" stroke="#d0d7de" stroke-width="1.5" fill="none"/>
-    <text x="84" y="195" fill="#0e7490" font-weight="700">azure/</text>
-    <text x="236" y="195"><tspan fill="#1f2328">Azure OpenAI Service</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Azure CLI</tspan></text>
-    <path d="M48 217.5 H74" stroke="#d0d7de" stroke-width="1.5" fill="none"/>
-    <text x="84" y="222" fill="#0e7490" font-weight="700">edge/</text>
-    <text x="236" y="222"><tspan fill="#1f2328">Cloudflare Workers</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Firebase Hosting</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Firebase Auth</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">GitHub Pages</tspan></text>
-    <path d="M48 244.5 H74" stroke="#d0d7de" stroke-width="1.5" fill="none"/>
-    <text x="84" y="249" fill="#0e7490" font-weight="700">lang/</text>
-    <text x="236" y="249"><tspan fill="#1f2328">Python (FastAPI)</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">TypeScript</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">JavaScript</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">React + Vite</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">HTML / CSS</tspan></text>
-    <path d="M48 271.5 H74" stroke="#d0d7de" stroke-width="1.5" fill="none"/>
-    <text x="84" y="276" fill="#0e7490" font-weight="700">ai-agent/</text>
-    <text x="236" y="276"><tspan fill="#1f2328">Claude Code</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Claude API</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">MCP</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Claude Design</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Claude Cowork</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">OpenAI API</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Gemini</tspan></text>
-    <path d="M48 298.5 H74" stroke="#d0d7de" stroke-width="1.5" fill="none"/>
-    <text x="84" y="303" fill="#0e7490" font-weight="700">iac-ops/</text>
-    <text x="236" y="303"><tspan fill="#1f2328">Terraform</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">GitHub Actions</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Docker</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">GA4</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">draw.io</tspan></text>
-    <path d="M48 325.5 H74" stroke="#d0d7de" stroke-width="1.5" fill="none"/>
-    <text x="84" y="330" fill="#0e7490" font-weight="700">server/</text>
-    <text x="236" y="330"><tspan fill="#1f2328">Rocky Linux / RHEL</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">OpenSSH</tspan><tspan fill="#818b98"> · </tspan><tspan fill="#1f2328">Postfix</tspan></text>
-    <text x="40" y="373" fill="#818b98">8 directories, 35 files</text>
+    <text x="40" y="86" textLength="113.4" lengthAdjust="spacing"><tspan fill="#1f1f1f">[</tspan><tspan fill="#0e7490">cvl@cloud</tspan> <tspan fill="#6d28d9">~</tspan><tspan fill="#1f1f1f">]$</tspan></text>
+    <text x="161.5" y="86" fill="#1f1f1f">tree ~/stack</text>
+    <text x="40" y="118" fill="#6d28d9" font-weight="700">~/stack</text>
+    <path d="M48 140.5 H74" stroke="#d0d0d0" stroke-width="1.5" fill="none"/>
+    <text x="84" y="145" fill="#0e7490" font-weight="700">aws/</text>
+    <text x="236" y="145"><tspan fill="#1f1f1f">EC2</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">S3</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Lambda</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">API Gateway</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">DynamoDB</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Aurora</tspan></text>
+    <path d="M48 167.5 H74" stroke="#d0d0d0" stroke-width="1.5" fill="none"/>
+    <text x="84" y="172" fill="#0e7490" font-weight="700">google-cloud/</text>
+    <text x="236" y="172"><tspan fill="#1f1f1f">Compute Engine</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Cloud Run</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Cloud Storage</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Artifact Registry</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Secret Manager</tspan></text>
+    <text x="236" y="194"><tspan fill="#1f1f1f">IAM / OIDC</tspan></text>
+    <path d="M48 216.5 H74" stroke="#d0d0d0" stroke-width="1.5" fill="none"/>
+    <text x="84" y="221" fill="#0e7490" font-weight="700">azure/</text>
+    <text x="236" y="221"><tspan fill="#1f1f1f">Azure VM</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Azure Monitor</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Azure OpenAI Service</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Azure CLI</tspan></text>
+    <path d="M48 243.5 H74" stroke="#d0d0d0" stroke-width="1.5" fill="none"/>
+    <text x="84" y="248" fill="#0e7490" font-weight="700">edge/</text>
+    <text x="236" y="248"><tspan fill="#1f1f1f">Cloudflare Workers</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Firebase Hosting</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Firebase Auth</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">GitHub Pages</tspan></text>
+    <path d="M48 270.5 H74" stroke="#d0d0d0" stroke-width="1.5" fill="none"/>
+    <text x="84" y="275" fill="#0e7490" font-weight="700">lang/</text>
+    <text x="236" y="275"><tspan fill="#1f1f1f">Python (FastAPI)</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">TypeScript</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">JavaScript</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">React + Vite</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">HTML / CSS</tspan></text>
+    <path d="M48 297.5 H74" stroke="#d0d0d0" stroke-width="1.5" fill="none"/>
+    <text x="84" y="302" fill="#0e7490" font-weight="700">ai-agent/</text>
+    <text x="236" y="302"><tspan fill="#1f1f1f">Claude Code</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Claude API</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">MCP</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Claude Design</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Claude Cowork</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">OpenAI API</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Gemini</tspan></text>
+    <path d="M48 324.5 H74" stroke="#d0d0d0" stroke-width="1.5" fill="none"/>
+    <text x="84" y="329" fill="#0e7490" font-weight="700">iac-ops/</text>
+    <text x="236" y="329"><tspan fill="#1f1f1f">Terraform</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">GitHub Actions</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Docker</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">GA4</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">draw.io</tspan></text>
+    <path d="M48 351.5 H74" stroke="#d0d0d0" stroke-width="1.5" fill="none"/>
+    <text x="84" y="356" fill="#0e7490" font-weight="700">server/</text>
+    <text x="236" y="356"><tspan fill="#1f1f1f">Rocky Linux / RHEL</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Windows Server</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">OpenSSH</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Postfix</tspan><tspan fill="#8c8c8c"> · </tspan><tspan fill="#1f1f1f">Squid</tspan></text>
+    <path d="M48 125 V351.5" stroke="#d0d0d0" stroke-width="1.5" fill="none"/>
+    <text x="40" y="399" fill="#8c8c8c">8 directories, 42 files</text>
   </g>
 </svg>

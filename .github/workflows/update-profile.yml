@@ -1,4 +1,4 @@
-# Zenn の最新記事と統計を、README とサイト（docs/）に毎日書き込む。
+# Zenn の最新記事と統計、YouTube の最新の動画を、README とサイト（docs/）に毎日書き込む。
 # 中身が変わったときだけコミットする。Actions タブの「Run workflow」で手動実行もできる。
 name: Update profile
 

@@ -1,9 +1,10 @@
-<a href="https://rniakkua35.github.io/rniakkua35/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/terminal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/terminal-light.svg"><img src="docs/assets/readme/terminal-dark.svg" width="100%" alt="cvl@github — クラウドボトムエンジニア / Cloud × AI Agent。Now: インフラ構築・API 開発・IaC。Zenn の記事数、最新記事、公開リポジトリの言語を毎日自動で更新しています"></picture></a>
+<a href="https://rniakkua35.github.io/rniakkua35/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/terminal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/terminal-light.svg"><img src="docs/assets/readme/terminal-dark.svg" width="100%" alt="Tera Term で SSH 接続した端末で neofetch を実行した画面。cvl@cloud — Cloud × AI Agent。Now: インフラ構築・API 開発・IaC。Zenn の記事数、最新記事、公開リポジトリの言語を毎日自動で更新しています"></picture></a>
 
 <p align="center">
   <samp>
     <a href="https://rniakkua35.github.io/rniakkua35/">website</a> ·
     <a href="https://zenn.dev/cvl">zenn</a> ·
+    <a href="https://www.youtube.com/@tameshimu">youtube</a> ·
     <a href="#writing">writing</a> ·
     <a href="#works">works</a> ·
     <a href="#stack">stack</a>
@@ -12,20 +13,33 @@
 
 <p align="center">
   マルチクラウドと AI エージェントを、手を動かして確かめるエンジニアです。<br>
-  詰まった話・解決した話は <a href="https://zenn.dev/cvl">Zenn</a> に書いています（記事 <!-- ZENN-COUNT:START -->39<!-- ZENN-COUNT:END --> 本）。
+  詰まった話・解決した話は <a href="https://zenn.dev/cvl">Zenn</a> に書いています（記事 <!-- ZENN-COUNT:START -->40<!-- ZENN-COUNT:END --> 本）。<br>
+  身近な「なぜ？」をシミュレーションで確かめる YouTube <a href="https://www.youtube.com/@tameshimu">ためしみゅ</a> もやっています。
 </p>
 
 ## <samp>~/writing</samp>
 
 <!-- ZENN:START -->
+- <samp>2026-12-21</samp>&nbsp; ⌚ [Garmin 公式 Personal API でローカル MCP サーバーを作る](https://zenn.dev/cvl/articles/garmin-personal-api-mcp)
 - <samp>2026-12-20</samp>&nbsp; 🧭 [Claude API と Bedrock（runtime / mantle）の違い](https://zenn.dev/cvl/articles/claude-api-vs-bedrock-runtime-mantle)
 - <samp>2026-12-19</samp>&nbsp; 🥚 [Claude Code の /buddy を孵化させた ― 入力欄の横に住む仮想ペットでできること](https://zenn.dev/cvl/articles/claude-code-buddy)
 - <samp>2026-12-16</samp>&nbsp; 🔎 [Claude Code のサブエージェントは自動で呼ばれるのか ― 構成レビュー役で確かめる](https://zenn.dev/cvl/articles/feea85c89b17b1)
 - <samp>2026-12-14</samp>&nbsp; 🚀 [GitHub Actions と Terraform で Google Cloud に CI/CD する ― キーレス認証](https://zenn.dev/cvl/articles/github-actions-terraform-googlecloud)
-- <samp>2026-12-12</samp>&nbsp; 🦊 [Claude Code で作った生態系シミュレーションを Cloudflare Workers に無料で公開する](https://zenn.dev/cvl/articles/cloudflare-workers-ecosystem-sim)
 <!-- ZENN:END -->
 
 <samp>→ <a href="https://zenn.dev/cvl">zenn.dev/cvl</a></samp> <sub>すべての記事はこちら。一覧は毎朝 6 時に自動で更新しています</sub>
+
+## <samp>~/youtube</samp>
+
+<!-- YOUTUBE:START -->
+<a href="https://www.youtube.com/@tameshimu/videos"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-channel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-channel-light.svg"><img src="docs/assets/readme/youtube-channel-dark.svg" width="100%" alt="ためしみゅ（YouTube @tameshimu）: 身近な「なぜ？」を、問いに合わせたシミュレーションで一から計算して確かめる科学チャンネル。論文や実験がある話は、本物の実験の結果とも比べます。動画 4 本、ショート 3 本"></picture></a>
+
+<a href="https://www.youtube.com/watch?v=fRYeI4LRo-M"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-video-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-video-1-light.svg"><img src="docs/assets/readme/youtube-video-1-dark.svg" width="32%" alt="飛行機は「後ろの席から」乗ると遅くなる理由｜180人の搭乗シミュレーション（2026-12-21 公開）"></picture></a>
+<a href="https://www.youtube.com/watch?v=Kyx03WWF0Mg"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-video-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-video-2-light.svg"><img src="docs/assets/readme/youtube-video-2-dark.svg" width="32%" alt="エスカレーターは片側をあけると遅くなる？【シミュレーション】（2026-12-21 公開）"></picture></a>
+<a href="https://www.youtube.com/watch?v=zQxQKjw-264"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-video-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-video-3-light.svg"><img src="docs/assets/readme/youtube-video-3-dark.svg" width="32%" alt="出口の前に柱を置くと、早く逃げられる？【避難シミュレーション】（2026-12-21 公開）"></picture></a>
+<!-- YOUTUBE:END -->
+
+<samp>→ <a href="https://www.youtube.com/@tameshimu">youtube.com/@tameshimu</a></samp> <sub>ショートもこちら。最新の動画は毎朝 6 時に自動で更新しています</sub>
 
 ## <samp>~/works</samp>
 
@@ -42,7 +56,9 @@
 
 ## <samp>~/stack</samp>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/stack-light.svg"><img src="docs/assets/readme/stack-dark.svg" width="100%" alt="技術スタック。AWS: S3・Lambda・API Gateway・EC2 / Google Cloud: Cloud Run・Cloud Storage・Artifact Registry・Secret Manager・IAM / OIDC / Azure: Azure OpenAI Service・Azure CLI / Edge: Cloudflare Workers・Firebase Hosting・Firebase Auth・GitHub Pages / 言語: Python (FastAPI)・TypeScript・JavaScript・React + Vite・HTML / CSS / AI Agent: Claude Code・Claude API・MCP・Claude Design・Claude Cowork・OpenAI API・Gemini / IaC・運用: Terraform・GitHub Actions・Docker・GA4・draw.io / サーバー: Rocky Linux / RHEL・OpenSSH・Postfix"></picture>
+<!-- STACK:START -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/stack-light.svg"><img src="docs/assets/readme/stack-dark.svg" width="100%" alt="技術スタック。aws: EC2・S3・Lambda・API Gateway・DynamoDB・Aurora / google-cloud: Compute Engine・Cloud Run・Cloud Storage・Artifact Registry・Secret Manager・IAM / OIDC / azure: Azure VM・Azure Monitor・Azure OpenAI Service・Azure CLI / edge: Cloudflare Workers・Firebase Hosting・Firebase Auth・GitHub Pages / lang: Python (FastAPI)・TypeScript・JavaScript・React + Vite・HTML / CSS / ai-agent: Claude Code・Claude API・MCP・Claude Design・Claude Cowork・OpenAI API・Gemini / iac-ops: Terraform・GitHub Actions・Docker・GA4・draw.io / server: Rocky Linux / RHEL・Windows Server・OpenSSH・Postfix・Squid"></picture>
+<!-- STACK:END -->
 
 <details>
 <summary><samp>~/off-the-cloud</samp></summary>
@@ -58,6 +74,7 @@
   <sub><samp>
     <a href="https://rniakkua35.github.io/rniakkua35/">website</a> ·
     <a href="https://zenn.dev/cvl">zenn</a> ·
-    画像と記事一覧は GitHub Actions で毎日更新
+    <a href="https://www.youtube.com/@tameshimu">youtube</a> ·
+    画像・記事・動画の一覧は GitHub Actions で毎日更新
   </samp></sub>
 </p>
