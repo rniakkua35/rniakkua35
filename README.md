@@ -13,18 +13,18 @@
 
 <p align="center">
   マルチクラウドと AI エージェントを、手を動かして確かめるエンジニアです。<br>
-  詰まった話・解決した話は <a href="https://zenn.dev/cvl">Zenn</a> に書いています（記事 <!-- ZENN-COUNT:START -->41<!-- ZENN-COUNT:END --> 本）。<br>
+  詰まった話・解決した話は <a href="https://zenn.dev/cvl">Zenn</a> に書いています（記事 <!-- ZENN-COUNT:START -->42<!-- ZENN-COUNT:END --> 本）。<br>
   身近な「なぜ？」をシミュレーションで確かめる YouTube <a href="https://www.youtube.com/@tameshimu">ためしみゅ</a> もやっています。
 </p>
 
 ## <samp>~/writing</samp>
 
 <!-- ZENN:START -->
+- <samp>2026-12-23</samp>&nbsp; 🔊 [Text-to-Speech を使ってみた](https://zenn.dev/cvl/articles/text-to-speech-youtube-narration)
 - <samp>2026-12-22</samp>&nbsp; 📺 [YouTube Data API で動画を非公開アップロードする ― OAuth クライアントの作り方](https://zenn.dev/cvl/articles/youtube-data-api-oauth-upload)
 - <samp>2026-12-21</samp>&nbsp; ⌚ [Garmin 公式 Personal API でローカル MCP サーバーを作る](https://zenn.dev/cvl/articles/garmin-personal-api-mcp)
 - <samp>2026-12-20</samp>&nbsp; 🧭 [Claude API と Bedrock（runtime / mantle）の違い](https://zenn.dev/cvl/articles/claude-api-vs-bedrock-runtime-mantle)
 - <samp>2026-12-19</samp>&nbsp; 🥚 [Claude Code の /buddy を孵化させた ― 入力欄の横に住む仮想ペットでできること](https://zenn.dev/cvl/articles/claude-code-buddy)
-- <samp>2026-12-16</samp>&nbsp; 🔎 [Claude Code のサブエージェントは自動で呼ばれるのか ― 構成レビュー役で確かめる](https://zenn.dev/cvl/articles/feea85c89b17b1)
 <!-- ZENN:END -->
 
 <samp>→ <a href="https://zenn.dev/cvl">zenn.dev/cvl</a></samp> <sub>すべての記事はこちら。一覧は毎朝 6 時に自動で更新しています</sub>
@@ -32,11 +32,11 @@
 ## <samp>~/youtube</samp>
 
 <!-- YOUTUBE:START -->
-<a href="https://www.youtube.com/@tameshimu/videos"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-channel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-channel-light.svg"><img src="docs/assets/readme/youtube-channel-dark.svg" width="100%" alt="ためしみゅ（YouTube @tameshimu）: 身近な「なぜ？」を、問いに合わせたシミュレーションで一から計算して確かめる科学チャンネル。論文や実験がある話は、本物の実験の結果とも比べます。動画 5 本、ショート 6 本"></picture></a>
+<a href="https://www.youtube.com/@tameshimu/videos"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-channel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-channel-light.svg"><img src="docs/assets/readme/youtube-channel-dark.svg" width="100%" alt="ためしみゅ（YouTube @tameshimu）: 身近な「なぜ？」を、問いに合わせたシミュレーションで一から計算して確かめる科学チャンネル。論文や実験がある話は、本物の実験の結果とも比べます。動画 6 本、ショート 8 本"></picture></a>
 
-<a href="https://www.youtube.com/watch?v=7f6WwRnEjho"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-video-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-video-1-light.svg"><img src="docs/assets/readme/youtube-video-1-dark.svg" width="32%" alt="渋滞すると隣の車線が速く見える理由｜2車線のシミュレーション（2026-12-22 公開）"></picture></a>
-<a href="https://www.youtube.com/watch?v=fRYeI4LRo-M"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-video-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-video-2-light.svg"><img src="docs/assets/readme/youtube-video-2-dark.svg" width="32%" alt="飛行機は「後ろの席から」乗ると遅くなる理由｜180人の搭乗シミュレーション（2026-12-21 公開）"></picture></a>
-<a href="https://www.youtube.com/watch?v=Kyx03WWF0Mg"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-video-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-video-3-light.svg"><img src="docs/assets/readme/youtube-video-3-dark.svg" width="32%" alt="エスカレーターは片側をあけると遅くなる？【シミュレーション】（2026-12-21 公開）"></picture></a>
+<a href="https://www.youtube.com/watch?v=Fi0C71MEA50"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-video-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-video-1-light.svg"><img src="docs/assets/readme/youtube-video-1-dark.svg" width="32%" alt="同じように放した振り子がバラバラになる理由｜二重振り子のシミュレーション（2026-12-23 公開）"></picture></a>
+<a href="https://www.youtube.com/watch?v=7f6WwRnEjho"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-video-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-video-2-light.svg"><img src="docs/assets/readme/youtube-video-2-dark.svg" width="32%" alt="渋滞すると隣の車線が速く見える理由｜2車線のシミュレーション（2026-12-22 公開）"></picture></a>
+<a href="https://www.youtube.com/watch?v=fRYeI4LRo-M"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/youtube-video-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/youtube-video-3-light.svg"><img src="docs/assets/readme/youtube-video-3-dark.svg" width="32%" alt="飛行機は「後ろの席から」乗ると遅くなる理由｜180人の搭乗シミュレーション（2026-12-21 公開）"></picture></a>
 <!-- YOUTUBE:END -->
 
 <samp>→ <a href="https://www.youtube.com/@tameshimu">youtube.com/@tameshimu</a></samp> <sub>ショートもこちら。最新の動画は毎朝 6 時に自動で更新しています</sub>
